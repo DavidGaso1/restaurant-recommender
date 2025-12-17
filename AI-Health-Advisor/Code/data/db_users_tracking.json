@@ -1,0 +1,1102 @@
+[
+  {
+    "user_id": "ND-001",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T12:08:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-002",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T03:00:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-003",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T22:20:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-004",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T08:52:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-005",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Yoruba",
+      "voice_enabled": false,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T20:55:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-006",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T01:54:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-007",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T06:05:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-008",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Igbo",
+      "voice_enabled": false,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T14:47:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-009",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T00:30:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-010",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T14:04:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-011",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T23:57:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-012",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T10:11:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-013",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Yoruba",
+      "voice_enabled": true,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T07:22:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-014",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Igbo",
+      "voice_enabled": false,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T04:15:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-015",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T17:11:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-016",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": false,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T11:44:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-017",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T22:48:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-018",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Yoruba",
+      "voice_enabled": true,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T13:30:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-019",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T10:49:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-020",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T15:10:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-021",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T10:02:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-022",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T05:27:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-023",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Igbo",
+      "voice_enabled": true,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T11:29:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-024",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T03:41:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-025",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Yoruba",
+      "voice_enabled": false,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T19:25:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-026",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T08:06:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-027",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T02:51:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-028",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T12:59:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-029",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T18:43:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-030",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Yoruba",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T06:58:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-031",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": false,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T09:12:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-032",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Igbo",
+      "voice_enabled": true,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T20:34:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-033",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T14:18:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-034",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T00:53:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-035",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T13:08:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-036",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T01:36:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-037",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T10:25:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-038",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Yoruba",
+      "voice_enabled": true,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T16:16:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-039",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Igbo",
+      "voice_enabled": false,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T08:35:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-040",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T13:58:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-041",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T21:40:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-042",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T05:01:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-043",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T14:35:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-044",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T00:09:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-045",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Yoruba",
+      "voice_enabled": false,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T23:38:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-046",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Smart Notifications"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T11:03:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-047",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": true,
+      "notification_type": "Health tips"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T07:14:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-048",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "English",
+      "voice_enabled": false,
+      "notification_type": "Order updates"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T03:19:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-049",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Igbo",
+      "voice_enabled": true,
+      "notification_type": "Meal reminders"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-09T12:20:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  },
+  {
+    "user_id": "ND-050",
+    "meal_history": {
+      "recent_meals": [],
+      "favorite_meals": [],
+      "meals_to_avoid": []
+    },
+    "app_preferences": {
+      "language": "Hausa",
+      "voice_enabled": true,
+      "notification_type": "Progress reports"
+    },
+    "tracking_data": {
+      "created_date": "2024-11-01T00:00:00Z",
+      "last_activity": "2025-12-08T18:24:00Z",
+      "last_profile_update": "2025-12-14T11:37:03Z",
+      "total_meals_logged": 0,
+      "total_recommendations_received": 0,
+      "recommendation_acceptance_rate": 0.0,
+      "average_meal_rating": 0.0
+    }
+  }
+]

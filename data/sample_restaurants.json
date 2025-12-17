@@ -1,0 +1,1861 @@
+[
+  {
+    "item_id": "food_001",
+    "name": "Margherita Pizza",
+    "restaurant": "Bella Italia",
+    "cuisine": "Italian",
+    "category": "Pizza",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "ingredients": [
+      "tomato",
+      "mozzarella",
+      "basil",
+      "olive-oil",
+      "flour"
+    ],
+    "nutrition": {
+      "calories": 250,
+      "protein": 12,
+      "carbs": 30,
+      "fat": 9
+    },
+    "price": 12000.99
+  },
+  {
+    "item_id": "food_002",
+    "name": "Chicken Burrito Bowl",
+    "restaurant": "Taco Haven",
+    "cuisine": "Mexican",
+    "category": "Bowl",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "rice",
+      "black-beans",
+      "corn",
+      "lettuce",
+      "cheese",
+      "salsa"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 35,
+      "carbs": 58,
+      "fat": 15
+    },
+    "price": 11000.5
+  },
+  {
+    "item_id": "food_003",
+    "name": "Thai Green Curry (Vegan)",
+    "restaurant": "Bangkok Street Food",
+    "cuisine": "Thai",
+    "category": "Curry",
+    "dietary_tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "tofu",
+      "coconut-milk",
+      "green-curry-paste",
+      "vegetables",
+      "thai-basil"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 18,
+      "carbs": 35,
+      "fat": 20
+    },
+    "price": 13000.99
+  },
+  {
+    "item_id": "food_004",
+    "name": "Salmon Teriyaki",
+    "restaurant": "Tokyo Kitchen",
+    "cuisine": "Japanese",
+    "category": "Fish",
+    "dietary_tags": [
+      "gluten-free",
+      "pescatarian"
+    ],
+    "ingredients": [
+      "salmon",
+      "teriyaki-sauce",
+      "ginger",
+      "garlic",
+      "sesame"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 40,
+      "carbs": 25,
+      "fat": 18
+    },
+    "price": 16000.99
+  },
+  {
+    "item_id": "food_005",
+    "name": "Greek Salad",
+    "restaurant": "Aegean Grill",
+    "cuisine": "Greek",
+    "category": "Salad",
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "cucumber",
+      "tomato",
+      "feta-cheese",
+      "olives",
+      "red-onion",
+      "olive-oil"
+    ],
+    "nutrition": {
+      "calories": 280,
+      "protein": 8,
+      "carbs": 12,
+      "fat": 22
+    },
+    "price": 9000.99
+  },
+  {
+    "item_id": "food_006",
+    "name": "BBQ Pulled Pork Sandwich",
+    "restaurant": "Smokey's BBQ",
+    "cuisine": "American",
+    "category": "Sandwich",
+    "dietary_tags": [],
+    "ingredients": [
+      "pork",
+      "bbq-sauce",
+      "coleslaw",
+      "bread",
+      "pickles"
+    ],
+    "nutrition": {
+      "calories": 650,
+      "protein": 38,
+      "carbs": 55,
+      "fat": 28
+    },
+    "price": 13000.5
+  },
+  {
+    "item_id": "food_007",
+    "name": "Palak Paneer",
+    "restaurant": "Curry House",
+    "cuisine": "Indian",
+    "category": "Curry",
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "spinach",
+      "paneer",
+      "cream",
+      "garam-masala",
+      "ginger",
+      "garlic"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 16,
+      "carbs": 18,
+      "fat": 20
+    },
+    "price": 12000.5
+  },
+  {
+    "item_id": "food_008",
+    "name": "Bibimbap",
+    "restaurant": "Seoul Garden",
+    "cuisine": "Korean",
+    "category": "Rice Bowl",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "rice",
+      "beef",
+      "vegetables",
+      "egg",
+      "gochujang",
+      "sesame-oil"
+    ],
+    "nutrition": {
+      "calories": 560,
+      "protein": 32,
+      "carbs": 68,
+      "fat": 18
+    },
+    "price": 14000.99
+  },
+  {
+    "item_id": "food_009",
+    "name": "Quinoa Buddha Bowl",
+    "restaurant": "Green Leaf Cafe",
+    "cuisine": "Mediterranean",
+    "category": "Bowl",
+    "dietary_tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "quinoa",
+      "chickpeas",
+      "avocado",
+      "kale",
+      "tahini",
+      "lemon"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 15,
+      "carbs": 52,
+      "fat": 18
+    },
+    "price": 11000.99
+  },
+  {
+    "item_id": "food_010",
+    "name": "Ribeye Steak",
+    "restaurant": "Prime Steakhouse",
+    "cuisine": "American",
+    "category": "Steak",
+    "dietary_tags": [
+      "gluten-free",
+      "keto"
+    ],
+    "ingredients": [
+      "ribeye-beef",
+      "butter",
+      "garlic",
+      "thyme",
+      "salt",
+      "pepper"
+    ],
+    "nutrition": {
+      "calories": 680,
+      "protein": 52,
+      "carbs": 2,
+      "fat": 52
+    },
+    "price": 28000.99
+  },
+  {
+    "item_id": "food_011",
+    "name": "Pho (Beef)",
+    "restaurant": "Saigon Noodles",
+    "cuisine": "Vietnamese",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "beef",
+      "rice-noodles",
+      "broth",
+      "bean-sprouts",
+      "basil",
+      "lime"
+    ],
+    "nutrition": {
+      "calories": 450,
+      "protein": 28,
+      "carbs": 55,
+      "fat": 12
+    },
+    "price": 12000.99
+  },
+  {
+    "item_id": "food_012",
+    "name": "Falafel Wrap",
+    "restaurant": "Mediterranean Express",
+    "cuisine": "Middle Eastern",
+    "category": "Wrap",
+    "dietary_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "ingredients": [
+      "chickpeas",
+      "tahini",
+      "lettuce",
+      "tomato",
+      "cucumber",
+      "pita"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 14,
+      "carbs": 48,
+      "fat": 15
+    },
+    "price": 9000.5
+  },
+  {
+    "item_id": "food_013",
+    "name": "Grilled Chicken Caesar Salad",
+    "restaurant": "Fresh Garden",
+    "cuisine": "American",
+    "category": "Salad",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "romaine-lettuce",
+      "parmesan",
+      "caesar-dressing",
+      "croutons"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 35,
+      "carbs": 18,
+      "fat": 24
+    },
+    "price": 11000.99
+  },
+  {
+    "item_id": "food_014",
+    "name": "Mushroom Risotto",
+    "restaurant": "Bella Italia",
+    "cuisine": "Italian",
+    "category": "Risotto",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "ingredients": [
+      "arborio-rice",
+      "mushrooms",
+      "parmesan",
+      "white-wine",
+      "butter",
+      "onion"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 14,
+      "carbs": 62,
+      "fat": 18
+    },
+    "price": 14500.5
+  },
+  {
+    "item_id": "food_015",
+    "name": "Shrimp Tacos",
+    "restaurant": "Taco Haven",
+    "cuisine": "Mexican",
+    "category": "Tacos",
+    "dietary_tags": [
+      "pescatarian"
+    ],
+    "ingredients": [
+      "shrimp",
+      "corn-tortillas",
+      "cabbage",
+      "lime",
+      "cilantro",
+      "salsa"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 22,
+      "carbs": 35,
+      "fat": 10
+    },
+    "price": 12500.5
+  },
+  {
+    "item_id": "food_016",
+    "name": "Tofu Pad Thai",
+    "restaurant": "Bangkok Street Food",
+    "cuisine": "Thai",
+    "category": "Noodles",
+    "dietary_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "ingredients": [
+      "rice-noodles",
+      "tofu",
+      "peanuts",
+      "bean-sprouts",
+      "lime",
+      "tamarind"
+    ],
+    "nutrition": {
+      "calories": 460,
+      "protein": 18,
+      "carbs": 58,
+      "fat": 16
+    },
+    "price": 11000.99
+  },
+  {
+    "item_id": "food_017",
+    "name": "Chicken Tikka Masala",
+    "restaurant": "Curry House",
+    "cuisine": "Indian",
+    "category": "Curry",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "cream",
+      "tikka-spices",
+      "ginger",
+      "garlic"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 38,
+      "carbs": 28,
+      "fat": 26
+    },
+    "price": 14500.99
+  },
+  {
+    "item_id": "food_018",
+    "name": "Sushi Platter",
+    "restaurant": "Tokyo Kitchen",
+    "cuisine": "Japanese",
+    "category": "Sushi",
+    "dietary_tags": [
+      "gluten-free",
+      "pescatarian"
+    ],
+    "ingredients": [
+      "salmon",
+      "tuna",
+      "rice",
+      "nori",
+      "wasabi",
+      "soy-sauce"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 28,
+      "carbs": 42,
+      "fat": 8
+    },
+    "price": 18000.99
+  },
+  {
+    "item_id": "food_019",
+    "name": "Grilled Vegetable Platter",
+    "restaurant": "Mediterranean Express",
+    "cuisine": "Mediterranean",
+    "category": "Vegetables",
+    "dietary_tags": [
+      "vegan",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "zucchini",
+      "eggplant",
+      "bell-peppers",
+      "onion",
+      "olive-oil",
+      "herbs"
+    ],
+    "nutrition": {
+      "calories": 220,
+      "protein": 6,
+      "carbs": 28,
+      "fat": 12
+    },
+    "price": 10500.5
+  },
+  {
+    "item_id": "food_020",
+    "name": "Bacon Cheeseburger",
+    "restaurant": "Burger Joint",
+    "cuisine": "American",
+    "category": "Burger",
+    "dietary_tags": [],
+    "ingredients": [
+      "beef",
+      "bacon",
+      "cheese",
+      "lettuce",
+      "tomato",
+      "bun",
+      "pickles"
+    ],
+    "nutrition": {
+      "calories": 720,
+      "protein": 42,
+      "carbs": 48,
+      "fat": 38
+    },
+    "price": 13500.99
+  },
+  {
+    "item_id": "food_021",
+    "name": "Okro Soup",
+    "restaurant": "African Delight",
+    "cuisine": "African",
+    "category": "Soup",
+    "dietary_tags": [],
+    "ingredients": [
+      "beef",
+      "okra",
+      "red oil",
+      "maggi",
+      "vegetables",
+      "onion",
+      "pepper",
+      "spices",
+      "salt",
+      "stock fish",
+      "crayfish",
+      "water"
+    ],
+    "nutrition": {
+      "calories": 720,
+      "protein": 42,
+      "carbs": 48,
+      "fat": 38
+    },
+    "price": 13000.99
+  },
+  {
+    "item_id": "food_022",
+    "name": "Egusi Soup",
+    "restaurant": "African Delight",
+    "cuisine": "African",
+    "category": "Soup",
+    "dietary_tags": [],
+    "ingredients": [
+      "beef",
+      "egusi",
+      "red oil",
+      "maggi",
+      "vegetables",
+      "onion",
+      "pepper",
+      "spices",
+      "salt",
+      "stock fish",
+      "crayfish",
+      "water"
+    ],
+    "nutrition": {
+      "calories": 720,
+      "protein": 42,
+      "carbs": 48,
+      "fat": 38
+    },
+    "price": 13000.99
+  },
+  {
+    "item_id": "food_023",
+    "name": "Jollof Rice with Chicken",
+    "restaurant": "Mama Put Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Rice",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "rice",
+      "tomato",
+      "pepper",
+      "onion",
+      "chicken",
+      "spices",
+      "oil",
+      "stock"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 32,
+      "carbs": 65,
+      "fat": 18
+    },
+    "price": 2500
+  },
+  {
+    "item_id": "food_024",
+    "name": "Egusi Soup with Pounded Yam",
+    "restaurant": "Calabar Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "egusi",
+      "beef",
+      "stockfish",
+      "crayfish",
+      "palm-oil",
+      "ugu",
+      "pepper",
+      "onion",
+      "pounded-yam"
+    ],
+    "nutrition": {
+      "calories": 680,
+      "protein": 38,
+      "carbs": 72,
+      "fat": 28
+    },
+    "price": 3000
+  },
+  {
+    "item_id": "food_025",
+    "name": "Suya (Spicy Grilled Beef)",
+    "restaurant": "Abuja Suya Spot",
+    "cuisine": "Nigerian",
+    "category": "Grilled",
+    "dietary_tags": [
+      "gluten-free",
+      "keto"
+    ],
+    "ingredients": [
+      "beef",
+      "suya-spice",
+      "groundnut",
+      "pepper",
+      "ginger",
+      "onion"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 45,
+      "carbs": 8,
+      "fat": 24
+    },
+    "price": 2000
+  },
+  {
+    "item_id": "food_026",
+    "name": "Moi Moi (Bean Pudding)",
+    "restaurant": "Yoruba Delights",
+    "cuisine": "Nigerian",
+    "category": "Side Dish",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "beans",
+      "pepper",
+      "onion",
+      "palm-oil",
+      "crayfish",
+      "egg"
+    ],
+    "nutrition": {
+      "calories": 280,
+      "protein": 18,
+      "carbs": 32,
+      "fat": 10
+    },
+    "price": 800
+  },
+  {
+    "item_id": "food_027",
+    "name": "Pepper Soup (Catfish)",
+    "restaurant": "River State Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free",
+      "pescatarian"
+    ],
+    "ingredients": [
+      "catfish",
+      "pepper",
+      "uziza",
+      "scent-leaf",
+      "ginger",
+      "garlic",
+      "spices"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 38,
+      "carbs": 5,
+      "fat": 16
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_028",
+    "name": "Fried Rice with Plantain",
+    "restaurant": "Lagos Diner",
+    "cuisine": "Nigerian",
+    "category": "Rice",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "rice",
+      "vegetables",
+      "chicken",
+      "shrimp",
+      "liver",
+      "curry",
+      "thyme",
+      "plantain"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 28,
+      "carbs": 68,
+      "fat": 22
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_029",
+    "name": "Okra Soup with Eba",
+    "restaurant": "Benue Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "okra",
+      "beef",
+      "stockfish",
+      "crayfish",
+      "palm-oil",
+      "pepper",
+      "eba",
+      "cassava"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 35,
+      "carbs": 65,
+      "fat": 24
+    },
+    "price": 2500
+  },
+  {
+    "item_id": "food_030",
+    "name": "Akara (Bean Cakes)",
+    "restaurant": "Mama Cass",
+    "cuisine": "Nigerian",
+    "category": "Snack",
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "beans",
+      "pepper",
+      "onion",
+      "salt",
+      "oil"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 14,
+      "carbs": 28,
+      "fat": 18
+    },
+    "price": 500
+  },
+  {
+    "item_id": "food_031",
+    "name": "Efo Riro (Vegetable Soup)",
+    "restaurant": "Yoruba Delights",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "spinach",
+      "beef",
+      "stockfish",
+      "palm-oil",
+      "pepper",
+      "crayfish",
+      "locust-beans"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 32,
+      "carbs": 22,
+      "fat": 28
+    },
+    "price": 2200
+  },
+  {
+    "item_id": "food_032",
+    "name": "Ofada Rice with Ayamase Sauce",
+    "restaurant": "Ogun Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Rice",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "ofada-rice",
+      "green-pepper",
+      "locust-beans",
+      "palm-oil",
+      "assorted-meat",
+      "onion"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 35,
+      "carbs": 68,
+      "fat": 24
+    },
+    "price": 3200
+  },
+  {
+    "item_id": "food_033",
+    "name": "Bitterleaf Soup with Semovita",
+    "restaurant": "Calabar Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "bitterleaf",
+      "beef",
+      "stockfish",
+      "crayfish",
+      "palm-oil",
+      "pepper",
+      "semovita"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 36,
+      "carbs": 58,
+      "fat": 22
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_034",
+    "name": "Nkwobi (Spicy Cow Foot)",
+    "restaurant": "Igbo Signature",
+    "cuisine": "Nigerian",
+    "category": "Delicacy",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "cow-foot",
+      "palm-oil",
+      "potash",
+      "utazi",
+      "ehuru",
+      "pepper",
+      "onion"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 38,
+      "carbs": 8,
+      "fat": 26
+    },
+    "price": 2500
+  },
+  {
+    "item_id": "food_035",
+    "name": "Yam Porridge (Asaro)",
+    "restaurant": "Mama Put Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Porridge",
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "yam",
+      "palm-oil",
+      "pepper",
+      "onion",
+      "crayfish",
+      "tomato",
+      "spices"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 12,
+      "carbs": 72,
+      "fat": 16
+    },
+    "price": 1800
+  },
+  {
+    "item_id": "food_036",
+    "name": "Boli and Groundnut (Roasted Plantain)",
+    "restaurant": "Roadside Boli",
+    "cuisine": "Nigerian",
+    "category": "Snack",
+    "dietary_tags": [
+      "vegan",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "plantain",
+      "groundnut"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 8,
+      "carbs": 58,
+      "fat": 12
+    },
+    "price": 600
+  },
+  {
+    "item_id": "food_037",
+    "name": "Edikang Ikong Soup",
+    "restaurant": "Calabar Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "ugu",
+      "waterleaf",
+      "beef",
+      "stockfish",
+      "periwinkle",
+      "crayfish",
+      "palm-oil",
+      "pepper"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 42,
+      "carbs": 18,
+      "fat": 32
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_038",
+    "name": "Abacha (African Salad)",
+    "restaurant": "Igbo Signature",
+    "cuisine": "Nigerian",
+    "category": "Salad",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "cassava",
+      "palm-oil",
+      "utazi",
+      "ugba",
+      "stockfish",
+      "garden-egg",
+      "pepper",
+      "crayfish"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 18,
+      "carbs": 42,
+      "fat": 16
+    },
+    "price": 1500
+  },
+  {
+    "item_id": "food_039",
+    "name": "Gizdodo (Gizzard and Plantain)",
+    "restaurant": "Lagos Diner",
+    "cuisine": "Nigerian",
+    "category": "Side Dish",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "gizzard",
+      "plantain",
+      "pepper",
+      "onion",
+      "tomato",
+      "oil",
+      "spices"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 28,
+      "carbs": 48,
+      "fat": 24
+    },
+    "price": 2200
+  },
+  {
+    "item_id": "food_040",
+    "name": "White Rice and Stew",
+    "restaurant": "Mama Put Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Rice",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "rice",
+      "tomato",
+      "pepper",
+      "beef",
+      "chicken",
+      "onion",
+      "oil",
+      "spices"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 32,
+      "carbs": 72,
+      "fat": 18
+    },
+    "price": 2000
+  },
+  {
+    "item_id": "food_041",
+    "name": "Puff Puff",
+    "restaurant": "Sweet Treats Bakery",
+    "cuisine": "Nigerian",
+    "category": "Snack",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "ingredients": [
+      "flour",
+      "sugar",
+      "yeast",
+      "nutmeg",
+      "milk",
+      "oil"
+    ],
+    "nutrition": {
+      "calories": 280,
+      "protein": 6,
+      "carbs": 42,
+      "fat": 12
+    },
+    "price": 300
+  },
+  {
+    "item_id": "food_042",
+    "name": "Fisherman Soup",
+    "restaurant": "River State Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free",
+      "pescatarian"
+    ],
+    "ingredients": [
+      "catfish",
+      "tilapia",
+      "periwinkle",
+      "crayfish",
+      "yam",
+      "uziza",
+      "pepper",
+      "onion"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 45,
+      "carbs": 32,
+      "fat": 18
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_043",
+    "name": "Ogbono Soup with Fufu",
+    "restaurant": "Benue Kitchen",
+    "cuisine": "Nigerian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "ogbono",
+      "beef",
+      "stockfish",
+      "crayfish",
+      "palm-oil",
+      "pepper",
+      "onion",
+      "fufu"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 35,
+      "carbs": 68,
+      "fat": 24
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_044",
+    "name": "Chin Chin",
+    "restaurant": "Sweet Treats Bakery",
+    "cuisine": "Nigerian",
+    "category": "Snack",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "ingredients": [
+      "flour",
+      "sugar",
+      "butter",
+      "milk",
+      "nutmeg",
+      "egg",
+      "oil"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 8,
+      "carbs": 52,
+      "fat": 16
+    },
+    "price": 500
+  },
+  {
+    "item_id": "food_045",
+    "name": "Jerk Chicken with Rice and Peas",
+    "restaurant": "Caribbean Vibes",
+    "cuisine": "Jamaican",
+    "category": "Grilled",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "jerk-spice",
+      "scotch-bonnet",
+      "thyme",
+      "rice",
+      "kidney-beans",
+      "coconut-milk"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 38,
+      "carbs": 62,
+      "fat": 18
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_046",
+    "name": "Bobotie (South African Curry)",
+    "restaurant": "Cape Town Kitchen",
+    "cuisine": "South African",
+    "category": "Curry",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "beef",
+      "curry-powder",
+      "egg",
+      "milk",
+      "bread",
+      "raisins",
+      "almonds",
+      "bay-leaf"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 32,
+      "carbs": 38,
+      "fat": 24
+    },
+    "price": 3200
+  },
+  {
+    "item_id": "food_047",
+    "name": "Bunny Chow",
+    "restaurant": "Durban Delights",
+    "cuisine": "South African",
+    "category": "Street Food",
+    "dietary_tags": [],
+    "ingredients": [
+      "bread",
+      "chicken-curry",
+      "potato",
+      "tomato",
+      "spices",
+      "coriander"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 28,
+      "carbs": 72,
+      "fat": 22
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_048",
+    "name": "Injera with Doro Wat",
+    "restaurant": "Ethiopian House",
+    "cuisine": "Ethiopian",
+    "category": "Traditional",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "teff",
+      "chicken",
+      "berbere",
+      "onion",
+      "garlic",
+      "ginger",
+      "egg",
+      "butter"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 35,
+      "carbs": 68,
+      "fat": 18
+    },
+    "price": 3800
+  },
+  {
+    "item_id": "food_049",
+    "name": "Koshari",
+    "restaurant": "Cairo Street Food",
+    "cuisine": "Egyptian",
+    "category": "Rice",
+    "dietary_tags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "ingredients": [
+      "rice",
+      "lentils",
+      "pasta",
+      "chickpeas",
+      "tomato-sauce",
+      "fried-onions",
+      "garlic"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 18,
+      "carbs": 78,
+      "fat": 12
+    },
+    "price": 2200
+  },
+  {
+    "item_id": "food_050",
+    "name": "Tagine (Lamb)",
+    "restaurant": "Marrakech Kitchen",
+    "cuisine": "Moroccan",
+    "category": "Stew",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "lamb",
+      "apricots",
+      "almonds",
+      "onion",
+      "tomato",
+      "cinnamon",
+      "cumin",
+      "saffron"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 42,
+      "carbs": 38,
+      "fat": 32
+    },
+    "price": 4200
+  },
+  {
+    "item_id": "food_051",
+    "name": "Couscous Royale",
+    "restaurant": "Marrakech Kitchen",
+    "cuisine": "Moroccan",
+    "category": "Grain",
+    "dietary_tags": [],
+    "ingredients": [
+      "couscous",
+      "lamb",
+      "chicken",
+      "merguez",
+      "vegetables",
+      "chickpeas",
+      "harissa"
+    ],
+    "nutrition": {
+      "calories": 680,
+      "protein": 45,
+      "carbs": 72,
+      "fat": 22
+    },
+    "price": 4500
+  },
+  {
+    "item_id": "food_052",
+    "name": "Fufu with Light Soup",
+    "restaurant": "Accra Kitchen",
+    "cuisine": "Ghanaian",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "cassava",
+      "plantain",
+      "goat-meat",
+      "tomato",
+      "pepper",
+      "ginger",
+      "garlic"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 32,
+      "carbs": 68,
+      "fat": 18
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_053",
+    "name": "Jollof Rice (Ghanaian Style)",
+    "restaurant": "Accra Kitchen",
+    "cuisine": "Ghanaian",
+    "category": "Rice",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "rice",
+      "tomato",
+      "pepper",
+      "onion",
+      "chicken",
+      "ginger",
+      "bay-leaf"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 28,
+      "carbs": 68,
+      "fat": 16
+    },
+    "price": 2500
+  },
+  {
+    "item_id": "food_054",
+    "name": "Braai Boerewors",
+    "restaurant": "Cape Town Kitchen",
+    "cuisine": "South African",
+    "category": "Grilled",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "beef",
+      "pork",
+      "coriander",
+      "nutmeg",
+      "cloves",
+      "vinegar",
+      "spices"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 35,
+      "carbs": 8,
+      "fat": 38
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_055",
+    "name": "Shiro Wat (Ethiopian Chickpea Stew)",
+    "restaurant": "Ethiopian House",
+    "cuisine": "Ethiopian",
+    "category": "Stew",
+    "dietary_tags": [
+      "vegan",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chickpea-flour",
+      "onion",
+      "garlic",
+      "ginger",
+      "berbere",
+      "oil"
+    ],
+    "nutrition": {
+      "calories": 380,
+      "protein": 16,
+      "carbs": 52,
+      "fat": 14
+    },
+    "price": 2200
+  },
+  {
+    "item_id": "food_056",
+    "name": "Pad Thai",
+    "restaurant": "Bangkok Express",
+    "cuisine": "Thai",
+    "category": "Noodles",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "rice-noodles",
+      "shrimp",
+      "tofu",
+      "peanuts",
+      "bean-sprouts",
+      "tamarind",
+      "lime"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 22,
+      "carbs": 58,
+      "fat": 18
+    },
+    "price": 3200
+  },
+  {
+    "item_id": "food_057",
+    "name": "Green Curry (Thai)",
+    "restaurant": "Bangkok Express",
+    "cuisine": "Thai",
+    "category": "Curry",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "coconut-milk",
+      "green-curry-paste",
+      "bamboo-shoots",
+      "thai-basil",
+      "eggplant"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 32,
+      "carbs": 28,
+      "fat": 32
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_058",
+    "name": "Ramen Bowl",
+    "restaurant": "Tokyo Street",
+    "cuisine": "Japanese",
+    "category": "Noodles",
+    "dietary_tags": [],
+    "ingredients": [
+      "ramen-noodles",
+      "pork",
+      "egg",
+      "nori",
+      "bamboo-shoots",
+      "miso",
+      "broth"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 35,
+      "carbs": 62,
+      "fat": 22
+    },
+    "price": 3800
+  },
+  {
+    "item_id": "food_059",
+    "name": "Sushi Roll Platter",
+    "restaurant": "Tokyo Street",
+    "cuisine": "Japanese",
+    "category": "Sushi",
+    "dietary_tags": [
+      "pescatarian"
+    ],
+    "ingredients": [
+      "salmon",
+      "tuna",
+      "avocado",
+      "cucumber",
+      "rice",
+      "nori",
+      "wasabi",
+      "soy-sauce"
+    ],
+    "nutrition": {
+      "calories": 420,
+      "protein": 28,
+      "carbs": 52,
+      "fat": 12
+    },
+    "price": 4500
+  },
+  {
+    "item_id": "food_060",
+    "name": "Bibimbap",
+    "restaurant": "Seoul Kitchen",
+    "cuisine": "Korean",
+    "category": "Rice Bowl",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "rice",
+      "beef",
+      "vegetables",
+      "egg",
+      "gochujang",
+      "sesame-oil",
+      "kimchi"
+    ],
+    "nutrition": {
+      "calories": 560,
+      "protein": 32,
+      "carbs": 68,
+      "fat": 18
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_061",
+    "name": "Korean Fried Chicken",
+    "restaurant": "Seoul Kitchen",
+    "cuisine": "Korean",
+    "category": "Fried",
+    "dietary_tags": [],
+    "ingredients": [
+      "chicken",
+      "gochujang",
+      "garlic",
+      "ginger",
+      "soy-sauce",
+      "honey",
+      "sesame"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 38,
+      "carbs": 48,
+      "fat": 28
+    },
+    "price": 3800
+  },
+  {
+    "item_id": "food_062",
+    "name": "Chicken Tikka Masala",
+    "restaurant": "Mumbai Spice",
+    "cuisine": "Indian",
+    "category": "Curry",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "cream",
+      "tikka-spices",
+      "ginger",
+      "garlic",
+      "fenugreek"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 38,
+      "carbs": 28,
+      "fat": 26
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_063",
+    "name": "Butter Chicken",
+    "restaurant": "Mumbai Spice",
+    "cuisine": "Indian",
+    "category": "Curry",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "butter",
+      "tomato",
+      "cream",
+      "kashmiri-chili",
+      "garam-masala",
+      "fenugreek"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 35,
+      "carbs": 32,
+      "fat": 32
+    },
+    "price": 3800
+  },
+  {
+    "item_id": "food_064",
+    "name": "Biryani (Chicken)",
+    "restaurant": "Mumbai Spice",
+    "cuisine": "Indian",
+    "category": "Rice",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "basmati-rice",
+      "chicken",
+      "yogurt",
+      "saffron",
+      "onion",
+      "spices",
+      "mint"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 35,
+      "carbs": 72,
+      "fat": 20
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_065",
+    "name": "Margherita Pizza",
+    "restaurant": "Bella Italia",
+    "cuisine": "Italian",
+    "category": "Pizza",
+    "dietary_tags": [
+      "vegetarian"
+    ],
+    "ingredients": [
+      "flour",
+      "tomato",
+      "mozzarella",
+      "basil",
+      "olive-oil"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 18,
+      "carbs": 58,
+      "fat": 18
+    },
+    "price": 3200
+  },
+  {
+    "item_id": "food_066",
+    "name": "Spaghetti Carbonara",
+    "restaurant": "Bella Italia",
+    "cuisine": "Italian",
+    "category": "Pasta",
+    "dietary_tags": [],
+    "ingredients": [
+      "spaghetti",
+      "bacon",
+      "egg",
+      "parmesan",
+      "black-pepper",
+      "garlic"
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein": 28,
+      "carbs": 68,
+      "fat": 26
+    },
+    "price": 3500
+  },
+  {
+    "item_id": "food_067",
+    "name": "Beef Tacos",
+    "restaurant": "Mexico Lindo",
+    "cuisine": "Mexican",
+    "category": "Tacos",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "beef",
+      "corn-tortillas",
+      "lettuce",
+      "cheese",
+      "tomato",
+      "sour-cream",
+      "salsa"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 32,
+      "carbs": 42,
+      "fat": 20
+    },
+    "price": 2800
+  },
+  {
+    "item_id": "food_068",
+    "name": "Chicken Burrito Bowl",
+    "restaurant": "Mexico Lindo",
+    "cuisine": "Mexican",
+    "category": "Bowl",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "chicken",
+      "rice",
+      "black-beans",
+      "corn",
+      "lettuce",
+      "cheese",
+      "guacamole",
+      "salsa"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 35,
+      "carbs": 62,
+      "fat": 18
+    },
+    "price": 3200
+  },
+  {
+    "item_id": "food_069",
+    "name": "Greek Salad",
+    "restaurant": "Athens Taverna",
+    "cuisine": "Greek",
+    "category": "Salad",
+    "dietary_tags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      "cucumber",
+      "tomato",
+      "feta-cheese",
+      "olives",
+      "red-onion",
+      "olive-oil",
+      "oregano"
+    ],
+    "nutrition": {
+      "calories": 320,
+      "protein": 12,
+      "carbs": 18,
+      "fat": 24
+    },
+    "price": 2500
+  },
+  {
+    "item_id": "food_070",
+    "name": "Gyros",
+    "restaurant": "Athens Taverna",
+    "cuisine": "Greek",
+    "category": "Wrap",
+    "dietary_tags": [],
+    "ingredients": [
+      "lamb",
+      "pita",
+      "tzatziki",
+      "tomato",
+      "onion",
+      "lettuce"
+    ],
+    "nutrition": {
+      "calories": 580,
+      "protein": 35,
+      "carbs": 48,
+      "fat": 26
+    },
+    "price": 3200
+  },
+  {
+    "item_id": "food_071",
+    "name": "Pho (Beef)",
+    "restaurant": "Hanoi Kitchen",
+    "cuisine": "Vietnamese",
+    "category": "Soup",
+    "dietary_tags": [
+      "gluten-free"
+    ],
+    "ingredients": [
+      "beef",
+      "rice-noodles",
+      "broth",
+      "bean-sprouts",
+      "basil",
+      "lime",
+      "ginger"
+    ],
+    "nutrition": {
+      "calories": 480,
+      "protein": 32,
+      "carbs": 58,
+      "fat": 12
+    },
+    "price": 3200
+  },
+  {
+    "item_id": "food_072",
+    "name": "Banh Mi",
+    "restaurant": "Hanoi Kitchen",
+    "cuisine": "Vietnamese",
+    "category": "Sandwich",
+    "dietary_tags": [],
+    "ingredients": [
+      "baguette",
+      "pork",
+      "pate",
+      "cucumber",
+      "pickled-vegetables",
+      "cilantro",
+      "chili"
+    ],
+    "nutrition": {
+      "calories": 520,
+      "protein": 28,
+      "carbs": 58,
+      "fat": 18
+    },
+    "price": 2500
+  }
+]

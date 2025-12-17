@@ -1,0 +1,152 @@
+Category,Dish Name,Primary Ingredients,Regional Association,Typical Serving Context
+SWALLOW DISHES,Eba (Garri),Cassava flour,National,Lunch/Dinner
+SWALLOW DISHES,Pounded Yam,Fresh yam,National (Premium),Lunch/Dinner
+SWALLOW DISHES,Semovita,Wheat semolina,National,Lunch/Dinner
+SWALLOW DISHES,Amala,Yam flour,Yoruba/Southwest,Lunch/Dinner
+SWALLOW DISHES,Fufu,Cassava,National,Lunch/Dinner
+SWALLOW DISHES,Wheat,Wheat flour,National,Lunch/Dinner
+SWALLOW DISHES,Tuwo Shinkafa,Rice flour,Hausa/Northern,Lunch/Dinner
+SWALLOW DISHES,Tuwo Masara,Corn flour,Hausa/Northern,Lunch/Dinner
+SWALLOW DISHES,Starch,Cassava starch,South-South,Lunch/Dinner
+SWALLOW DISHES,Akpu,Fermented cassava,Igbo/Southeast,Lunch/Dinner
+SWALLOW DISHES,Oat Swallow,Oat flour,National (Modern),Lunch/Dinner
+SWALLOW DISHES,Plantain Fufu,Unripe plantain,National (Modern),Lunch/Dinner
+SOUPS,Egusi Soup,"Melon seeds, vegetables, meat/fish",National,Lunch/Dinner
+SOUPS,Ogbono Soup,"Wild mango seeds, meat/fish",National,Lunch/Dinner
+SOUPS,Efo Riro,"Spinach/vegetables, peppers, meat",Yoruba/Southwest,Lunch/Dinner
+SOUPS,Ewedu,Jute leaves,Yoruba/Southwest,Lunch/Dinner
+SOUPS,Okra Soup,"Okra, meat/fish",National,Lunch/Dinner
+SOUPS,Draw Soup,Okra and ogbono combination,National,Lunch/Dinner
+SOUPS,Bitter Leaf Soup,"Bitter leaf, meat/fish",Igbo/Southeast,Lunch/Dinner
+SOUPS,Afang Soup,"Afang leaves, water leaves",South-South,Lunch/Dinner
+SOUPS,Edikang Ikong,"Water leaves, fluted pumpkin",South-South,Lunch/Dinner
+SOUPS,White Soup (Ofe Nsala),"Yam, catfish, spices",Igbo/Southeast,Lunch/Dinner
+SOUPS,Banga Soup,"Palm nuts, meat/fish",South-South,Lunch/Dinner
+SOUPS,Gbegiri,Beans,Yoruba/Southwest,Lunch/Dinner
+SOUPS,Miyan Kuka,Baobab leaves,Hausa/Northern,Lunch/Dinner
+SOUPS,Miyan Taushe,"Pumpkin, groundnut",Hausa/Northern,Lunch/Dinner
+SOUPS,Catfish Pepper Soup,"Catfish, spices, peppers",National,Appetizer/Main
+SOUPS,Goat Meat Pepper Soup,"Goat meat, spices",National,Appetizer/Main
+SOUPS,Chicken Pepper Soup,"Chicken, spices",National,Appetizer/Main
+SOUPS,Cow Leg Pepper Soup,"Cow leg, spices",National,Appetizer/Main
+SOUPS,Black Soup,"Palm fruit, spices",South-South,Lunch/Dinner
+SOUPS,Groundnut Soup,"Groundnut paste, meat",National,Lunch/Dinner
+SOUPS,Uziza Soup,"Uziza leaves, meat/fish",Southeast,Lunch/Dinner
+SOUPS,Achi Soup,"Achi seeds, vegetables",Igbo/Southeast,Lunch/Dinner
+SOUPS,Oha Soup,"Oha leaves, meat/fish",Igbo/Southeast,Lunch/Dinner
+SOUPS,Ora Soup,"Ora leaves, meat/fish",South-South,Lunch/Dinner
+RICE DISHES,Jollof Rice,"Rice, tomatoes, peppers, spices",National,Lunch/Dinner/Events
+RICE DISHES,Fried Rice,"Rice, vegetables, meat, eggs",National,Lunch/Dinner/Events
+RICE DISHES,Coconut Rice,"Rice, coconut milk, spices",National,Lunch/Dinner
+RICE DISHES,Native Jollof Rice,"Rice, palm oil, local spices",South-South/Southeast,Lunch/Dinner
+RICE DISHES,Ofada Rice with Ayamase,"Ofada rice, green pepper sauce",Yoruba/Southwest,Lunch/Dinner
+RICE DISHES,White Rice with Stew,"Rice, tomato stew",National,Lunch/Dinner
+RICE DISHES,White Rice with Tomato Stew,"Rice, tomato-based stew",National,Lunch/Dinner
+RICE DISHES,Concoction Rice,"Rice mixed with vegetables, fish",South-South,Lunch/Dinner
+RICE DISHES,Smoky Party Jollof,"Rice, smoked preparation",National,Events/Special
+RICE DISHES,Masa,Rice cakes,Hausa/Northern,Breakfast/Snack
+BEANS AND LEGUMES,Moi Moi,"Black-eyed peas, peppers, eggs",National,Breakfast/Lunch
+BEANS AND LEGUMES,Akara,"Black-eyed peas, peppers",National,Breakfast/Snack
+BEANS AND LEGUMES,Ewa Agoyin,"Beans, pepper sauce",Yoruba/Southwest,Breakfast/Lunch
+BEANS AND LEGUMES,Ewa Riro,"Stewed beans, peppers, palm oil",Yoruba/Southwest,Breakfast/Lunch
+BEANS AND LEGUMES,Beans Porridge,"Beans, plantain/yam, palm oil",National,Lunch/Dinner
+BEANS AND LEGUMES,Gbegiri,Bean soup,Yoruba/Southwest,Lunch/Dinner
+YAM PREPARATIONS,Pounded Yam,Fresh yam,National,Lunch/Dinner
+YAM PREPARATIONS,Boiled Yam,Yam with sauce/stew,National,Breakfast/Lunch
+YAM PREPARATIONS,Yam Porridge (Asaro),"Yam, palm oil, peppers",National,Lunch/Dinner
+YAM PREPARATIONS,Fried Yam,"Yam slices, oil",National,Breakfast/Snack
+YAM PREPARATIONS,Yam and Egg Sauce,"Yam, egg preparation",National,Breakfast
+YAM PREPARATIONS,Yam and Fish Stew,"Yam, fish stew",National,Breakfast/Lunch
+YAM PREPARATIONS,Yam and Garden Egg Sauce,"Yam, garden egg sauce",National,Breakfast/Lunch
+YAM PREPARATIONS,Ji Akwukwo,Yam with vegetables,Igbo/Southeast,Lunch/Dinner
+YAM PREPARATIONS,Ikokore,Water yam pottage,Yoruba/Southwest,Lunch/Dinner
+PLANTAIN DISHES,Boiled Plantain,Ripe/unripe plantain,National,Breakfast/Lunch
+PLANTAIN DISHES,Fried Plantain (Dodo),Ripe plantain,National,All meals/Snack
+PLANTAIN DISHES,Plantain and Beans,"Plantain, beans",National,Breakfast/Lunch
+PLANTAIN DISHES,Plantain Porridge,"Unripe plantain, palm oil",National,Lunch/Dinner
+PLANTAIN DISHES,Boli,Roasted plantain,National,Snack/Street food
+PLANTAIN DISHES,Gizdodo,"Gizzard, plantain",National,Appetizer/Side
+PLANTAIN DISHES,Plantain Chips,Sliced fried plantain,National,Snack
+GRILLED PROTEINS,Suya,Spiced skewered meat,Hausa/National,Snack/Evening
+GRILLED PROTEINS,Kilishi,Dried spiced meat,Hausa/Northern,Snack
+GRILLED PROTEINS,Asun,Spicy grilled goat meat,Yoruba/Southwest,Appetizer/Main
+GRILLED PROTEINS,Grilled Chicken,"Chicken, spices",National,Lunch/Dinner
+GRILLED PROTEINS,Grilled Fish,"Fish, spices",National,Lunch/Dinner
+GRILLED PROTEINS,Grilled Turkey,"Turkey, spices",National,Lunch/Dinner
+FRIED PROTEINS,Fried Chicken,Chicken with batter/seasoning,National,Lunch/Dinner
+FRIED PROTEINS,Fried Turkey,"Turkey, seasoning",National,Lunch/Dinner
+FRIED PROTEINS,Fried Fish (Croaker),Croaker fish,National,Lunch/Dinner
+FRIED PROTEINS,Fried Fish (Mackerel/Titus),Mackerel,National,Lunch/Dinner
+FRIED PROTEINS,Fried Fish (Tilapia),Tilapia,National,Lunch/Dinner
+FRIED PROTEINS,Fried Catfish,Catfish,National,Lunch/Dinner
+FRIED PROTEINS,Fried Goat Meat,Goat meat,National,Lunch/Dinner
+FRIED PROTEINS,Fried Beef,Beef,National,Lunch/Dinner
+PEPPERED AND STEWED PROTEINS,Peppered Chicken,"Chicken, hot peppers",National,Appetizer/Main
+PEPPERED AND STEWED PROTEINS,Peppered Snail,"Snail, peppers",National,Appetizer/Delicacy
+PEPPERED AND STEWED PROTEINS,Peppered Gizzard,"Chicken gizzard, peppers",National,Appetizer/Side
+PEPPERED AND STEWED PROTEINS,Cow Leg (Ponmo),"Cow skin, stew",National,Side/Main
+PEPPERED AND STEWED PROTEINS,Shaki (Tripe),"Beef tripe, stew",National,Side/Main
+PEPPERED AND STEWED PROTEINS,Roundabout,"Intestines, spices",National,Side/Main
+PEPPERED AND STEWED PROTEINS,Liver,Beef/chicken liver,National,Side/Main
+PEPPERED AND STEWED PROTEINS,Kidney,Beef kidney,National,Side/Main
+PEPPERED AND STEWED PROTEINS,Assorted Meat,Mixed offal and meat,National,Side/Main
+PEPPERED AND STEWED PROTEINS,Bush Meat,Wild game meat,National,Delicacy/Main
+PEPPERED AND STEWED PROTEINS,Ngwo Ngwo,Spicy goat meat,Igbo/Southeast,Appetizer/Main
+PORRIDGE DISHES,Corn Porridge (Ogi/Pap),Fermented corn,National,Breakfast
+PORRIDGE DISHES,Agidi,Corn jelly,National,Breakfast/Side
+PORRIDGE DISHES,Plantain Porridge,"Unripe plantain, palm oil",National,Lunch/Dinner
+PORRIDGE DISHES,Potato Porridge,"Sweet potato, spices",National,Lunch/Dinner
+PORRIDGE DISHES,Mixed Vegetable Porridge,"Vegetables, fish/meat",National,Lunch/Dinner
+PORRIDGE DISHES,Yam Porridge,"Yam, palm oil",National,Lunch/Dinner
+BREAKFAST SPECIALTIES,Akara with Pap,"Bean cakes, corn porridge",National,Breakfast
+BREAKFAST SPECIALTIES,Moi Moi with Pap,"Bean pudding, corn porridge",National,Breakfast
+BREAKFAST SPECIALTIES,Bread and Akara,"Bread, bean cakes",National,Breakfast
+BREAKFAST SPECIALTIES,Bread and Egg,"Bread, eggs",National,Breakfast
+BREAKFAST SPECIALTIES,Egg Sauce,"Eggs, peppers, tomatoes",National,Breakfast
+BREAKFAST SPECIALTIES,Yam and Egg,"Boiled yam, eggs",National,Breakfast
+BREAKFAST SPECIALTIES,Yam and Stew,"Boiled yam, stew",National,Breakfast
+BREAKFAST SPECIALTIES,Plantain and Egg,"Plantain, eggs",National,Breakfast
+BREAKFAST SPECIALTIES,Pancakes,"Flour, milk, eggs",National,Breakfast
+BREAKFAST SPECIALTIES,Custard,"Custard powder, milk",National,Breakfast
+BREAKFAST SPECIALTIES,Oats,Oat porridge,National,Breakfast
+BREAKFAST SPECIALTIES,Indomie (Instant Noodles),"Noodles, various additions",National,Breakfast/Snack
+BREAKFAST SPECIALTIES,Spaghetti,"Pasta, sauce",National,Breakfast/Lunch
+BREAKFAST SPECIALTIES,Macaroni,"Pasta, sauce",National,Breakfast/Lunch
+SNACKS AND SMALL CHOPS,Puff Puff,Fried dough balls,National,Snack/Events
+SNACKS AND SMALL CHOPS,Buns,Sweet bread rolls,National,Snack
+SNACKS AND SMALL CHOPS,Chin Chin,Fried dough snack,National,Snack/Events
+SNACKS AND SMALL CHOPS,Coconut Candy,"Coconut, sugar",National,Snack
+SNACKS AND SMALL CHOPS,Kuli Kuli,Groundnut cake,Hausa/Northern,Snack
+SNACKS AND SMALL CHOPS,Kokoro,Crunchy corn snack,National,Snack
+SNACKS AND SMALL CHOPS,Plantain Chips,Fried plantain slices,National,Snack
+SNACKS AND SMALL CHOPS,Cassava Chips,Fried cassava slices,National,Snack
+SNACKS AND SMALL CHOPS,Roasted Groundnuts,Groundnuts,National,Snack
+SNACKS AND SMALL CHOPS,Meat Pie,Pastry with meat filling,National,Snack
+SNACKS AND SMALL CHOPS,Sausage Roll,Pastry with sausage,National,Snack
+SNACKS AND SMALL CHOPS,Fish Roll,Pastry with fish filling,National,Snack
+SNACKS AND SMALL CHOPS,Chicken Pie,Pastry with chicken,National,Snack
+SNACKS AND SMALL CHOPS,Samosa,Fried triangular pastry,National,Snack
+SNACKS AND SMALL CHOPS,Spring Rolls,Wrapped vegetables/meat,National,Snack
+BEVERAGES,Zobo,"Hibiscus leaves, spices",National,All occasions
+BEVERAGES,Kunu,Millet/tiger nut,Hausa/Northern/National,All occasions
+BEVERAGES,Chapman,"Mixed soft drinks, fruit",National,All occasions
+BEVERAGES,Fresh Orange Juice,Orange,National,All occasions
+BEVERAGES,Fresh Pineapple Juice,Pineapple,National,All occasions
+BEVERAGES,Fresh Watermelon Juice,Watermelon,National,All occasions
+BEVERAGES,Pawpaw Juice,Pawpaw,National,All occasions
+BEVERAGES,Smoothies,"Mixed fruits, yogurt",National,All occasions
+BEVERAGES,Soy Milk,Soybeans,National,Breakfast/Health
+BEVERAGES,Fura da Nono,"Millet balls, fermented milk",Hausa/Northern,All occasions
+BEVERAGES,Palm Wine,Palm sap,National,Social occasions
+REGIONAL SPECIALTIES,Abacha (African Salad),"Cassava, vegetables",Igbo/Southeast,Appetizer/Main
+REGIONAL SPECIALTIES,Nkwobi,Spicy cow foot,Igbo/Southeast,Appetizer/Delicacy
+REGIONAL SPECIALTIES,Isi Ewu,"Goat head, spices",Igbo/Southeast,Delicacy
+REGIONAL SPECIALTIES,Ukodo,Yam and plantain pepper soup,South-South,Main
+REGIONAL SPECIALTIES,Editan Soup,Editan leaves,South-South,Lunch/Dinner
+REGIONAL SPECIALTIES,Atama Soup,"Atama leaves, periwinkle",South-South,Lunch/Dinner
+REGIONAL SPECIALTIES,Ekpang Nkukwo,"Wrapped cocoyam, water leaf",South-South,Lunch/Dinner
+REGIONAL SPECIALTIES,Afere Ebot,Vegetable soup,South-South,Lunch/Dinner
+REGIONAL SPECIALTIES,Fisherman Soup,Assorted seafood,South-South,Lunch/Dinner
+REGIONAL SPECIALTIES,Unripe Plantain Porridge,Unripe plantain,National,Lunch/Dinner
+REGIONAL SPECIALTIES,Ukwa (Breadfruit),Breadfruit seeds,Igbo/Southeast,Snack/Main
+REGIONAL SPECIALTIES,Agbugbu (Oil Bean),"Oil bean, spices",Igbo/Southeast,Side/Main

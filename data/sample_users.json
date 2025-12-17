@@ -1,0 +1,66 @@
+[
+  {
+    "user_id": "user_001",
+    "name": "Alice Johnson",
+    "dietary_preferences": ["vegetarian", "low-carb"],
+    "allergies": ["nuts"],
+    "favorite_cuisines": ["Italian", "Mediterranean"],
+    "disliked_ingredients": ["mushrooms", "olives"]
+  },
+  {
+    "user_id": "user_002",
+    "name": "Bob Smith",
+    "dietary_preferences": ["none"],
+    "allergies": [],
+    "favorite_cuisines": ["Mexican", "American", "BBQ"],
+    "disliked_ingredients": ["cilantro"]
+  },
+  {
+    "user_id": "user_003",
+    "name": "Carol Martinez",
+    "dietary_preferences": ["vegan", "gluten-free"],
+    "allergies": ["dairy", "eggs"],
+    "favorite_cuisines": ["Thai", "Vietnamese", "Indian"],
+    "disliked_ingredients": []
+  },
+  {
+    "user_id": "user_004",
+    "name": "David Lee",
+    "dietary_preferences": ["keto"],
+    "allergies": ["shellfish"],
+    "favorite_cuisines": ["Japanese", "Korean"],
+    "disliked_ingredients": ["bell-peppers"]
+  },
+  {
+    "user_id": "user_005",
+    "name": "Emma Wilson",
+    "dietary_preferences": ["pescatarian"],
+    "allergies": [],
+    "favorite_cuisines": ["Mediterranean", "Greek", "Seafood"],
+    "disliked_ingredients": ["anchovies"]
+  },
+  {
+    "user_id": "user_006",
+    "name": "Frank Brown",
+    "dietary_preferences": ["none"],
+    "allergies": ["gluten"],
+    "favorite_cuisines": ["Chinese", "Japanese"],
+    "disliked_ingredients": ["liver"]
+  },
+  {
+    "user_id": "user_007",
+    "name": "Grace Taylor",
+    "dietary_preferences": ["vegetarian"],
+    "allergies": [],
+    "favorite_cuisines": ["Indian", "Middle Eastern"],
+    "disliked_ingredients": ["eggplant"]
+  },
+  {
+    "user_id": "user_008",
+    "name": "Henry Davis",
+    "dietary_preferences": ["paleo"],
+    "allergies": ["soy"],
+    "favorite_cuisines": ["American", "Steakhouse"],
+    "disliked_ingredients": ["beans"]
+  }
+]

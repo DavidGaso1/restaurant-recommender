@@ -1,0 +1,871 @@
+[
+  {
+    "user_id": "ND-001",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-002",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-003",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Pan-Nigerian",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-004",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-005",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-006",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-007",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-008",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-009",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-010",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-011",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Pan-Nigerian",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-012",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-013",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-014",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-015",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-016",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-017",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-018",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-019",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Pan-Nigerian",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-020",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-021",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-022",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Pan-Nigerian",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-023",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-024",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-025",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-026",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-027",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-028",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-029",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-030",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-031",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-032",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-033",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-034",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Pan-Nigerian",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-035",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-036",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-037",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-038",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-039",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-040",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-041",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Pan-Nigerian",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-042",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-043",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-044",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-045",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-046",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-047",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-048",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Pan-Nigerian",
+        "International"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-049",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  },
+  {
+    "user_id": "ND-050",
+    "cuisine_preferences": {
+      "regional_preference": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ],
+      "liked_cuisines": [],
+      "disliked_cuisines": [],
+      "never_tried": [],
+      "willing_to_try_new": true,
+      "spice_tolerance": "medium",
+      "texture_preferences": [],
+      "flavor_preferences": []
+    },
+    "practical_constraints": {}
+  }
+]

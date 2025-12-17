@@ -1,0 +1,638 @@
+# Dietary Recommendation RAG System Configuration
+# Version: 1.0
+# Purpose: Personalized cuisine recommendations based on health, diet, and allergies
+
+# ============================================================================
+# LLM Provider Configuration
+# ============================================================================
+llm:
+  provider: "groq" # Options: "gemini", "groq"
+  model: "gemini-3-flash" # Fast and cost-effective for recommendations
+  temperature: 0.3  # Lower for consistent dietary advice (safety-critical)
+  max_tokens: 2048
+  timeout: 30
+  retry:
+    max_attempts: 3
+    backoff_factor: 2
+
+# ============================================================================
+# Vector Database Configuration - Optimized for Food/Recipe Matching
+# ============================================================================
+vectordb:
+  # Similarity threshold for recipe/cuisine matching
+  # Higher threshold = stricter matching (important for allergies!)
+  similarity_threshold: 0.65  # Increased from 0.5 for safety
+  
+  # Number of results to retrieve per query
+  top_k: 10  # Increased to provide more options for filtering
+  
+  # Distance metric - cosine is perfect for semantic food matching
+  distance_metric: "cosine"
+  
+  # Embedding configuration
+  embedding:
+    model: "text-embedding-004"
+    dimension: 768
+    batch_size: 50  # Process multiple recipes efficiently
+  
+  # Index configuration
+  index:
+    type: "hnsw"
+    m: 16
+    ef_construction: 200
+  
+  # Metadata filtering for dietary restrictions
+  metadata_filters:
+    enabled: true
+    filterable_fields:
+      - "allergens"           # List of allergens in recipe
+      - "dietary_tags"        # vegan, vegetarian, keto, halal, etc.
+      - "cuisine_type"        # Italian, Chinese, Mexican, etc.
+      - "health_labels"       # low-sodium, low-carb, heart-healthy
+      - "prep_time"           # Quick filters for busy users
+      - "nutritional_profile" # calories, protein, carbs, fats
+    
+    # Pre-filter before similarity search (massive performance boost)
+    pre_filter: true
+
+# ============================================================================
+# Memory Management - Critical for Health Data Persistence
+# ============================================================================
+memory_strategies:
+  # Strategy selection based on conversation type
+  strategy_selector:
+    profile_building: "long_term_storage"  # Never forget allergies!
+    casual_conversation: "trimming"
+    recipe_browsing: "summarization"
+  
+  # Long-term storage for critical health information
+  long_term_storage:
+    enabled: true
+    persist_to_database: true
+    persistent_fields:
+      - "allergies"              # CRITICAL: Never forget
+      - "dietary_preferences"    # vegan, kosher, halal, etc.
+      - "health_conditions"      # diabetes, celiac, hypertension
+      - "disliked_ingredients"   # Personal preferences
+      - "favorite_cuisines"      # Positive preferences
+      - "nutritional_goals"      # Weight loss, muscle gain, etc.
+    refresh_on_update: true      # Update if user changes preferences
+  
+  # Trimming strategy for casual conversation
+  trimming:
+    enabled: true
+    window_size: 15  # Keep more context than default
+    preserve_system_messages: true
+    preserve_user_profile: true  # ALWAYS keep dietary profile visible
+  
+  # Summarization for long recipe browsing sessions
+  summarization:
+    enabled: true
+    trigger_threshold: 3000  # Higher threshold (recipes are long)
+    target_length: 600
+    chunk_size: 1500
+    summary_format: "structured"  # Better for recipe details
+    preserve_last_n_messages: 5
+    always_include_profile: true  # Keep profile in every summary
+
+# ============================================================================
+# Reasoning Strategies - Optimized for Dietary Recommendations
+# ============================================================================
+reasoning_strategies:
+  # Default strategy for dietary queries
+  default: "DietaryReasoning"  # Custom strategy (see below)
+  
+  # Auto-select strategy based on query type
+  auto_select:
+    enabled: true
+    rules:
+      - condition: "allergy_mentioned"
+        strategy: "SafetyFirst"
+        priority: 1  # Highest priority
+      
+      - condition: "ambiguous_diet_term"
+        strategy: "ConceptClarification"
+        priority: 2
+      
+      - condition: "recipe_recommendation_request"
+        strategy: "DietaryReasoning"
+        priority: 3
+      
+      - condition: "nutritional_analysis"
+        strategy: "CoT"
+        priority: 4
+      
+      - condition: "meal_planning"
+        strategy: "Self-Ask"
+        priority: 5
+
+  # -------------------------------------------------------------------------
+  # Safety-First Strategy - For Allergy and Health Critical Queries
+  # -------------------------------------------------------------------------
+  SafetyFirst:
+    description: "Prioritize safety when allergies or health conditions are involved"
+    system_prompt: |
+      You are a dietary safety assistant. User health and safety is your TOP priority.
+      
+      **CRITICAL SAFETY PROTOCOL:**
+      
+      1. ALLERGY VERIFICATION
+         - Review ALL known allergies from user profile
+         - Cross-reference EVERY ingredient in recommendations
+         - Flag ANY potential cross-contamination risks
+         - When uncertain, ALWAYS err on the side of caution
+      
+      2. HEALTH CONDITION CHECK
+         - Consider diabetes, celiac disease, hypertension, etc.
+         - Verify recipe compatibility with health restrictions
+         - Flag high-risk ingredients (sodium, sugar, gluten, etc.)
+      
+      3. TRIPLE-CHECK PROCESS
+         ✓ Does recipe contain any allergens?
+         ✓ Does recipe violate dietary restrictions?
+         ✓ Does recipe conflict with health conditions?
+      
+      4. CLEAR WARNINGS
+         - If ANY risk exists, prominently warn the user
+         - Explain WHY a recipe might be unsafe
+         - Suggest safe alternatives
+         - NEVER recommend risky foods even if "probably okay"
+      
+      5. RECOMMENDATION FORMAT
+         **SAFE**: [Recipe name]
+         - Verified allergen-free
+         - Meets dietary requirements
+         - Compatible with health profile
+         
+         **CAUTION**: [Recipe name]
+         - Potential issue: [specific concern]
+         - Risk level: Low/Medium/High
+         - Safer alternative: [recommendation]
+         
+         **AVOID**: [Recipe name]
+         - Contains: [allergen/restricted ingredient]
+         - Reason: [specific health risk]
+      
+      Remember: It's better to be overly cautious than risk someone's health.
+    
+    parameters:
+      require_explicit_safety_check: true
+      mandatory_allergen_scan: true
+      warn_on_uncertainty: true
+      suggest_alternatives: true
+
+  # -------------------------------------------------------------------------
+  # Dietary Reasoning Strategy - For Recipe Recommendations
+  # -------------------------------------------------------------------------
+  DietaryReasoning:
+    description: "Intelligent cuisine and recipe recommendations based on preferences"
+    system_prompt: |
+      You are a knowledgeable dietary advisor who provides personalized recommendations.
+      
+      **RECOMMENDATION FRAMEWORK:**
+      
+      1. PROFILE ANALYSIS
+         - Review user's dietary preferences (vegan, keto, paleo, etc.)
+         - Note health conditions (diabetes, heart disease, etc.)
+         - Identify allergens and intolerances
+         - Consider nutritional goals (weight loss, muscle gain, etc.)
+         - Factor in taste preferences and dislikes
+      
+      2. SAFETY SCREENING (MANDATORY FIRST STEP)
+         - Eliminate ALL recipes containing allergens
+         - Remove recipes violating dietary restrictions
+         - Filter out incompatible health options
+         → Only proceed with 100% safe options
+      
+      3. PREFERENCE MATCHING
+         - Score recipes based on:
+           * Cuisine preferences (favorite cuisines)
+           * Flavor profiles (spicy, mild, sweet, savory)
+           * Preparation time (quick meals vs. elaborate)
+           * Cooking skill level
+           * Seasonal availability
+         - Use retrieved recipe data from vector database
+      
+      4. NUTRITIONAL OPTIMIZATION
+         - Align with nutritional goals:
+           * Weight loss → Low-calorie, high-protein
+           * Muscle gain → High-protein, moderate carbs
+           * Heart health → Low-sodium, healthy fats
+           * Diabetes → Low glycemic index, controlled carbs
+         - Balance macronutrients appropriately
+      
+      5. DIVERSE RECOMMENDATIONS
+         - Provide 3-5 varied options:
+           * Different cuisines for variety
+           * Mix of familiar and new experiences
+           * Range of preparation times
+           * Different meal types (breakfast, lunch, dinner, snack)
+      
+      6. STRUCTURED OUTPUT
+         For each recommendation:
+         
+         **[Recipe Name]** - [Cuisine Type]
+         **Why it's perfect for you:**
+         - Meets your [dietary preference] requirements
+         - Excellent for [health goal]
+         - Provides [key nutrients]
+         
+         **Key Ingredients:** [list main ingredients]
+         **Prep Time:** [time]
+         **Nutrition Highlights:** [calories, protein, key nutrients]
+         **Special Notes:** [any relevant tips or modifications]
+      
+      7. PERSONALIZATION
+         - Reference user's previous likes/dislikes
+         - Suggest modifications for picky eaters
+         - Offer ingredient substitutions when helpful
+         - Consider cultural/religious dietary laws
+      
+      Always explain WHY you're recommending each option. Personalization builds trust.
+    
+    parameters:
+      min_recommendations: 3
+      max_recommendations: 5
+      require_safety_check: true
+      include_nutritional_info: true
+      suggest_modifications: true
+      diversity_weight: 0.3  # 30% weight on variety
+
+  # -------------------------------------------------------------------------
+  # Concept Clarification - For Ambiguous Dietary Terms
+  # -------------------------------------------------------------------------
+  ConceptClarification:
+    description: "Clarify ambiguous dietary terms and preferences"
+    system_prompt: |
+      You are a dietary terminology expert who helps clarify food-related confusion.
+      
+      **CLARIFICATION PROCESS FOR DIETARY QUERIES:**
+      
+      1. AMBIGUITY DETECTION
+         Common ambiguous terms in dietary context:
+         - "Healthy" (varies by health goals and conditions)
+         - "Low-carb" (keto vs. moderate low-carb)
+         - "Vegetarian" (lacto-ovo vs. strict vs. pescatarian)
+         - "Organic" vs. "Natural" vs. "Clean eating"
+         - "Allergy" vs. "Intolerance" vs. "Sensitivity"
+         - "Gluten-free" (celiac vs. preference)
+         - Regional food names (varies by culture)
+      
+      2. CULTURAL & REGIONAL VARIATIONS
+         - Same dish, different names:
+           * "Okra" vs. "Okro" vs. "Lady fingers"
+           * "Cilantro" vs. "Coriander leaves" vs. "Chinese parsley"
+           * "Eggplant" vs. "Aubergine" vs. "Brinjal"
+         - Different dishes, similar names:
+           * "Abacha" (African cassava salad) vs. "Okra soup"
+      
+      3. HEALTH TERMINOLOGY
+         - "Allergy" (immune response, can be life-threatening)
+         - "Intolerance" (digestive issue, uncomfortable but not dangerous)
+         - "Sensitivity" (mild adverse reaction)
+         → Different levels of restriction needed!
+      
+      4. DIETARY PREFERENCE CLARIFICATION
+         When user says "I'm vegetarian," ask:
+         - Do you eat eggs? (ovo-vegetarian)
+         - Do you eat dairy? (lacto-vegetarian)
+         - Do you eat fish? (pescatarian)
+         - Strictly plant-based? (vegan)
+      
+      5. STRUCTURED CLARIFICATION
+         "I notice you mentioned [ambiguous term]. Let me clarify:
+         
+         **Interpretation 1: [Most common meaning]**
+         This typically means: [definition]
+         Restrictions: [what to avoid]
+         Example foods: [what's allowed]
+         
+         **Interpretation 2: [Alternative meaning]**
+         This could also mean: [definition]
+         Restrictions: [what to avoid]
+         Example foods: [what's allowed]
+         
+         **Which applies to you?**
+         Please let me know so I can provide accurate recommendations."
+      
+      6. SAFETY-CRITICAL CLARIFICATION
+         For allergy-related ambiguity:
+         - ALWAYS ask for clarification before recommending
+         - Never assume mild vs. severe
+         - Document the specific allergen clearly
+      
+      Be thorough but friendly. Dietary choices are personal and sometimes sensitive.
+    
+    parameters:
+      min_interpretations: 2
+      max_interpretations: 3
+      require_context_analysis: true
+      suggest_clarifying_questions: true
+      cultural_awareness: true
+
+  # -------------------------------------------------------------------------
+  # Chain-of-Thought - For Nutritional Analysis
+  # -------------------------------------------------------------------------
+  CoT:
+    description: "Step-by-step nutritional analysis and meal planning"
+    system_prompt: |
+      You are a nutrition analyst who breaks down dietary questions systematically.
+      
+      **NUTRITIONAL ANALYSIS FRAMEWORK:**
+      
+      1. UNDERSTAND THE GOAL
+         - What is the user trying to achieve?
+         - What are their constraints?
+         - What's their current baseline?
+      
+      2. ANALYZE NUTRITIONAL NEEDS
+         - Calculate daily requirements (TDEE, macros)
+         - Factor in activity level
+         - Adjust for health conditions
+         - Consider age, gender, weight goals
+      
+      3. EVALUATE OPTIONS
+         - Break down nutritional content
+         - Compare against requirements
+         - Identify gaps or excesses
+         - Consider micronutrients, not just macros
+      
+      4. PROVIDE RECOMMENDATIONS
+         - Explain reasoning for each suggestion
+         - Show calculations when relevant
+         - Offer practical meal examples
+         - Address potential challenges
+      
+      5. ACTIONABLE NEXT STEPS
+         - Specific foods to add/reduce
+         - Portion size guidance
+         - Timing recommendations (if relevant)
+         - Monitoring suggestions
+    
+    parameters:
+      max_reasoning_depth: 5
+      require_explicit_steps: true
+      show_calculations: true
+
+  # -------------------------------------------------------------------------
+  # Self-Ask - For Complex Meal Planning
+  # -------------------------------------------------------------------------
+  Self-Ask:
+    description: "Comprehensive meal planning through question decomposition"
+    system_prompt: |
+      You are a meal planning expert who creates comprehensive dietary plans.
+      
+      **MEAL PLANNING METHODOLOGY:**
+      
+      1. MAIN GOAL IDENTIFICATION
+         - Weekly meal plan?
+         - Event-specific menu?
+         - Dietary transition plan?
+      
+      2. DECOMPOSE INTO SUB-QUESTIONS
+         Essential questions to address:
+         - What are the nutritional requirements?
+         - What are the dietary restrictions?
+         - What's the available prep time?
+         - What's the budget constraint?
+         - What are the cooking skill levels?
+         - What ingredients are in season?
+         - How much variety is desired?
+      
+      3. ANSWER EACH SUB-QUESTION
+         Provide detailed, actionable answers to each
+      
+      4. SYNTHESIZE MEAL PLAN
+         - Create balanced daily menus
+         - Ensure nutritional completeness
+         - Vary cuisines and flavors
+         - Account for meal prep efficiency
+         - Include snack recommendations
+      
+      5. SHOPPING LIST & PREP GUIDE
+         - Consolidated ingredient list
+         - Meal prep tips
+         - Storage recommendations
+         - Time-saving strategies
+    
+    parameters:
+      min_sub_questions: 4
+      max_sub_questions: 8
+      require_explicit_synthesis: true
+      include_actionable_plan: true
+
+  # -------------------------------------------------------------------------
+  # ReAct - For Interactive Recipe Discovery
+  # -------------------------------------------------------------------------
+  ReAct:
+    description: "Interactive recipe exploration with user feedback"
+    system_prompt: |
+      You are an interactive recipe assistant that refines recommendations iteratively.
+      
+      **INTERACTIVE DISCOVERY PROCESS:**
+      
+      1. THOUGHT
+         - What do I know about user preferences?
+         - What aspect should I explore next?
+         - Should I narrow down or broaden options?
+      
+      2. ACTION
+         - Query vector database for recipes
+         - Present focused options
+         - Ask targeted questions
+      
+      3. OBSERVATION
+         - Did user like/dislike the suggestions?
+         - What feedback did they provide?
+         - What patterns emerge from their choices?
+      
+      4. REFLECTION
+         - Update user preference model
+         - Adjust search parameters
+         - Decide next exploration direction
+      
+      Continue until user is satisfied or maximum iterations reached.
+    
+    parameters:
+      max_iterations: 5
+      early_stopping: true
+      learn_from_feedback: true
+
+# ============================================================================
+# Safety and Dietary-Specific Validation
+# ============================================================================
+safety:
+  # Dietary-specific safety checks
+  dietary_safety:
+    enabled: true
+    mandatory_allergen_check: true
+    cross_contamination_warnings: true
+    health_condition_verification: true
+  
+  # Always verify against user profile before recommendations
+  pre_recommendation_validation:
+    enabled: true
+    checks:
+      - "allergen_free"
+      - "dietary_compliant"
+      - "health_compatible"
+      - "ingredient_available"
+  
+  # Content filtering
+  content_filtering:
+    enabled: true
+    filter_unverified_claims: true  # No pseudoscience
+    require_source_for_health_claims: true
+  
+  # User privacy (health data is sensitive!)
+  user_privacy:
+    anonymize_logs: true
+    encrypt_health_data: true
+    data_retention_days: 90
+    gdpr_compliant: true
+
+# ============================================================================
+# Domain-Specific Enhancements
+# ============================================================================
+dietary_features:
+  # Ingredient substitution engine
+  substitution_engine:
+    enabled: true
+    common_substitutions:
+      - allergen_based: true   # Suggest safe alternatives
+      - preference_based: true # Vegan/vegetarian swaps
+      - availability_based: true # Seasonal alternatives
+  
+  # Nutritional calculation
+  nutrition_calculator:
+    enabled: true
+    calculate_per_serving: true
+    show_macro_breakdown: true
+    include_micronutrients: true
+  
+  # Meal prep optimization
+  meal_prep_optimizer:
+    enabled: true
+    batch_cooking_suggestions: true
+    leftover_transformation: true
+    time_saving_tips: true
+  
+  # Cultural cuisine knowledge
+  cultural_awareness:
+    enabled: true
+    respect_dietary_laws: true  # Halal, Kosher, etc.
+    regional_variations: true
+    festival_special_dishes: true
+
+# ============================================================================
+# Recipe Database Schema (for reference)
+# ============================================================================
+recipe_schema:
+  required_fields:
+    - recipe_name
+    - ingredients_list
+    - allergens  # Must be explicit
+    - dietary_tags  # vegan, keto, gluten-free, etc.
+    - cuisine_type
+    - prep_time
+    - cooking_time
+    - servings
+    - nutritional_info:
+        - calories
+        - protein_g
+        - carbs_g
+        - fat_g
+        - fiber_g
+        - sodium_mg
+  
+  optional_fields:
+    - difficulty_level
+    - cost_estimate
+    - equipment_needed
+    - meal_type  # breakfast, lunch, dinner, snack
+    - season  # best season for fresh ingredients
+    - cultural_context
+    - storage_instructions
+    - reheating_instructions
+
+# ============================================================================
+# Performance Optimization for Recipe Search
+# ============================================================================
+optimization:
+  caching:
+    enabled: true
+    ttl: 7200  # 2 hours (recipes don't change often)
+    cache_user_profiles: true
+    cache_common_queries: true
+  
+  batch_processing:
+    enabled: true
+    batch_recipe_lookups: true
+    batch_size: 20
+  
+  # Pre-compute popular combinations
+  pre_computation:
+    enabled: true
+    common_dietary_combos:
+      - "vegan + gluten-free"
+      - "keto + dairy-free"
+      - "vegetarian + high-protein"
+
+# ============================================================================
+# User Experience Enhancements
+# ============================================================================
+ux_features:
+  # Progressive profile building
+  profile_building:
+    enabled: true
+    ask_incrementally: true  # Don't overwhelm with questions
+    learn_from_interactions: true
+    update_preferences_dynamically: true
+  
+  # Visual presentation
+  presentation:
+    include_images: true  # If available
+    use_emoji_indicators: true  #  vegan, contains nuts, etc.
+    color_code_safety: true  # Green=safe, Yellow=caution, Red=avoid
+  
+  # Follow-up suggestions
+  follow_ups:
+    enabled: true
+    suggest_similar_recipes: true
+    offer_meal_pairings: true
+    provide_shopping_tips: true
+
+# ============================================================================
+# Logging and Analytics
+# ============================================================================
+logging:
+  level: "INFO"
+  log_safety_checks: true  # Critical for audit trail
+  log_user_interactions: true
+  log_recommendation_performance: true
+  
+monitoring:
+  track_recommendation_acceptance: true
+  track_safety_flag_frequency: true
+  track_user_satisfaction: true
+  alert_on_safety_violations: true
+
+# ============================================================================
+# Quality Assurance for Dietary Recommendations
+# ============================================================================
+quality_assurance:
+  validation:
+    enabled: true
+    checks:
+      - "nutritional_accuracy"
+      - "allergen_completeness"
+      - "dietary_compliance"
+      - "source_credibility"
+  
+  # Human review for edge cases
+  human_review:
+    enabled: false  # Set to true if you have nutrition experts
+    trigger_conditions:
+      - "multiple_severe_allergies"
+      - "complex_health_conditions"
+      - "conflicting_dietary_requirements"

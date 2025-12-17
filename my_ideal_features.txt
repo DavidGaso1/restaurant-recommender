@@ -1,0 +1,488 @@
+# ═══════════════════════════════════════════════════════
+# NUTRIDINE - AI-POWERED HEALTH & FAST FOOD COMPANION
+# ═══════════════════════════════════════════════════════
+
+## WHAT IS THIS APP?
+
+**NutriDine** is an intelligent health-conscious restaurant recommendation and food analysis platform that combines AI-powered nutrition advice with personalized restaurant recommendations. It acts as your personal health advisor and food examiner, helping you make informed dietary choices based on your health profile, preferences, and goals.
+
+**Core Mission**: Transform how people discover food by integrating nutritional intelligence with restaurant discovery, making healthy eating accessible, personalized, and delightful.
+
+---
+
+##  CURRENT TECHNOLOGY STACK
+
+### Backend
+- **Framework**: FastAPI (Python)
+- **Database**: PostgreSQL / SQLite (dual support)
+- **AI Engines**: 
+  - Groq API (fast inference)
+  - Google Gemini (vision & chat)
+- **Authentication**: JWT + OAuth (Google, Apple)
+- **OTP**: Phone verification system
+
+### Frontend
+- **Framework**: React 18 + Vite
+- **State Management**: Zustand
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **HTTP Client**: Axios
+
+### AI/ML Features
+- **Collaborative Filtering**: User-based recommendations
+- **Content-Based Filtering**: Item similarity matching
+- **Hybrid Recommender**: Combined approach (CF + CB + Health)
+- **RAG System**: Retrieval-Augmented Generation for nutrition knowledge
+- **Computer Vision**: Food image analysis and recognition
+- **Health Advisor**: Personalized dietary recommendations
+- **AI Chat**: Natural language processing for health consultations
+- **AI Voice**: Voice commands and responses
+- **AI Translation**: Real-time language translation
+
+---
+
+## IMPLEMENTED FEATURES
+
+###  AUTHENTICATION & USER MANAGEMENT
+
+#### Sign Up / Sign In
+- **Email/Password**: JWT-based authentication
+- **Google OAuth**: One-click social login
+- **Apple Sign In/ Sign Up**: iOS-integrated authentication
+- **Phone OTP**: SMS verification for phone-based login
+- **Password Management**: Forgot/reset password flow
+- **Profile Creation**: Name, email, phone, dietary preferences, allergies, health conditions
+
+#### User Profile System
+- **Personal Information**: Editable name, email, contact details
+- **Dietary Preferences**: Vegetarian, vegan, keto, paleo, etc.
+- **Allergies & Restrictions**: Nut allergies, lactose intolerance, gluten-free, etc.
+- **Health Goals**: Weight loss, muscle gain, heart health, diabetes management, etc.
+- **Account Settings Tabs**:
+  - Account (personal info + dietary data)
+  - Billing (payment methods)
+  - Orders (order history)
+  - General Settings (notifications, security)
+
+#### User Profile Management
+- **Profile Editing**: Update personal information,
+                      add or remove dietary preferences,
+                      add or remove allergies,
+                      add or remove health goals
+- **Security Settings**: Change password, update email, manage notifications
+- **Order History**: View past orders, order details, and status updates
+- **Payment Management**: Fund account with bank transfer(balance with be displayed on the dashboard)
+
+---
+
+### AI HEALTH ADVISOR & CHAT
+
+#### Main Chat Interface (`Chat.jsx`)
+- **Full-page conversational AI** for nutrition questions and answers
+- **RAG-Powered Responses**: Context-aware answers from nutrition knowledge base
+- **Image Upload**: Analyze food nutrition from photos and place orders from the restaurant
+- **Camera Capture**: Take live photos for instant food analysis
+- **Rich Food Cards**: Visual recommendations with images, descriptions, and diet links
+- **Quick Question Chips**: One-tap suggestions to start conversations
+- **Message Sync**: Shared state with floating chat
+- **Vision Analysis Badge**: Shows when AI uses computer vision
+- **AI Voice**: Voice commands and responses in natural languages
+- **AI Translation**: Real-time language translation
+
+#### Floating Health Advisor (`HealthAdvisorChat.jsx`)
+- **Minimizable widget** available on all pages
+- **Same features as main chat**: Image upload, camera, RAG, food cards
+- **Persistent across navigation**: Stays open while browsing
+- **Quick Questions**: Contextual suggestions
+- **Synchronized Messages**: Real-time sync with main chat page
+
+#### Food Examiner (`FoodAnalyzer.jsx` + API)
+- **Text-based Analysis**: Enter food name for health breakdown
+- **Image Analysis**: Upload or capture food photos
+- **Computer Vision**: AI recognizes food items from images
+- **Health Scoring**: 0-100 score based on nutritional value
+- **Detailed Breakdown**:
+  - Calories, protein, carbs, fats
+  - Vitamins and minerals
+  - Health benefits
+  - Potential concerns
+  - Dietary compatibility (vegan, keto, etc.)
+- **Personalized Insights**: Recommendations based on user's health profile
+
+#### AI Capabilities
+- **Natural Language Understanding**: Conversational queries
+- **Context Retention**: Session-based chat memory
+- **Multi-turn Conversations**: Follow-up questions
+- **Personalized Advice**: Considers user allergies, preferences, health goals
+- **Real-time Analysis**: \<1s response time for food queries
+
+---
+
+### RESTAURANT & FOOD DISCOVERY
+
+#### Home Page
+- **Restaurant Grid**: Browse available restaurants with images
+- **Search & Filter**: Find specific cuisines, price ranges,restaurant name, address,distance to your location, rating, and number of reviews
+- **Featured Items**: Trending and popular dishes
+- **Quick Access**: Navigation to all major features
+
+#### Restaurant Detail Page
+- **Full Restaurant Profile**: Name, address, hours, contact, distance to your location.
+- **Menu Display**: Complete food items with prices
+- **Reviews & Ratings**: User-generated feedback
+- **Nutrition Information**: Health data for menu items
+- **Order Integration**: Add to cart functionality
+
+#### Search & Discovery
+- **Smart Search**: Find restaurants by name, cuisine, location
+- **Advanced Filters**: Price range, dietary options, ratings
+- **Trending View**: Popular items and restaurants
+- **Similar Items**: AI-powered recommendations
+
+---
+
+### RECOMMENDATION ENGINE
+
+#### Hybrid Algorithm (40% CF + 40% CB + 20% Health)
+- **Collaborative Filtering**: "Users like you also liked..."
+- **Content-Based**: Similar items based on attributes
+- **Health Filtering**: Matches user's dietary needs
+- **Real-time Learning**: Updates from user interactions
+
+#### User Interactions Tracking
+- **View**: Item page visits
+- **Like**: Favorites/saves
+- **Order**: Purchase history
+- **Rate**: 1-5 star ratings
+- **Review**: Text feedback
+
+#### Recommendation Types
+- **Personalized Feed**: Homepage recommendations
+- **Trending**: Popular across all users (30-day window)
+- **Similar Items**: "If you like X, try Y"
+- **Health-Conscious**: Filtered by dietary restrictions
+
+---
+
+### DASHBOARD & ANALYTICS
+
+#### User Dashboard
+
+- **Balance**: Account balance and payment history
+- **Activity Overview**: Recent orders, interactions, reviews
+- **Health Stats**: Nutrition tracking, goals progress
+- **Recommendation History**: Past suggestions and their outcomes
+- **Quick Actions**: Fast access to favorite features
+- **Order History**: View past orders, order details, and status updates
+
+---
+
+### LEGAL & INFORMATIONAL PAGES
+
+#### Complete Policy Suite
+- **About Us**: Company information and mission
+- **Contact Us**: Support form with email/phone
+- **Privacy Policy**: Data protection and usage
+- **Terms of Service**: User agreements
+- **Cookie Policy**: Cookie usage disclosure
+- **Payment Policy**: Transaction terms
+- **Refund Policy**: Return and refund rules
+- **Security Policy**: Data security measures
+- **FAQ**: Frequently asked questions
+- **Blog**: Health tips and nutrition articles
+- **Testimonials**: User success stories
+
+#### Help Center
+- **Knowledge Base**: Categorized support articles
+- **Contact Support**: Direct messaging
+- **Quick Links**: Common actions
+
+---
+
+### UI/UX COMPONENTS
+
+#### Core Components
+- **Navbar**: Responsive navigation with user menu
+- **Footer**: Links to legal pages, social media
+- **Layout**: Consistent page structure
+- **RestaurantCard**: Reusable restaurant display
+- **FoodAnalyzer**: Nutrition analysis widget
+- **CameraCapture**: Live camera interface with preview
+- **HealthAdvisorChat**: Floating AI assistant
+- **AdminLayout**: Admin panel navigation
+
+#### Design System
+- **Primary Colors**: Custom health-focused palette
+- **Typography**: Inter/Roboto for readability
+- **Glassmorphism**: Modern card designs
+- **Animations**: Smooth transitions and micro-interactions
+- **Responsive**: Mobile-first, tablet, desktop optimized
+- **Accessibility**: WCAG-compliant components
+
+---
+
+### 🔧 ADMIN PANEL
+
+#### Admin Dashboard
+- **User Management**: View, edit, delete users
+- **Restaurant Management**: CRUD operations for restaurants
+- **Food Item Management**: Menu management
+- **Analytics**: Usage statistics, popular items
+- **Content Moderation**: Review management
+
+---
+
+## BACKEND API ENDPOINTS
+
+### Authentication
+- `POST /api/auth/register` - User registration
+- `POST /api/auth/login` - Email/password login
+- `POST /api/auth/google` - Google OAuth
+- `POST /api/auth/apple` - Apple Sign In
+- `POST /api/auth/phone/send-otp` - Send phone verification
+- `POST /api/auth/phone/verify-otp` - Verify OTP code
+- `GET /api/auth/me` - Get current user
+
+### Recommendations
+- `POST /api/recommendations` - Get personalized recommendations
+- `GET /api/recommendations/{user_id}` - User-specific suggestions
+- `GET /api/trending` - Trending items (days, top_n params)
+- `GET /api/similar/{item_id}` - Similar item recommendations
+
+### Health & Analysis
+- `POST /api/analyze/food` - Analyze food by name (detailed depth)
+- `POST /api/analyze/meal-plan` - Full meal plan analysis
+- `POST /api/analyze/image` - Food image recognition + analysis
+- `POST /api/chat` - AI health advisor conversation
+
+### Food & Restaurants
+- `GET /api/foods` - List available foods
+- `GET /api/items` - List food items (with filters)
+- `GET /api/items/{item_id}` - Get item details
+
+### User Management
+- `GET /api/users` - List users (admin)
+- `GET /api/users/{user_id}` - User profile
+- `POST /api/interactions` - Record user action (view/like/order/rate)
+
+### System
+- `GET /health` - API health check
+- `GET /api/health` - Detailed health status
+
+---
+
+##  USER JOURNEY EXAMPLES
+
+### New User Onboarding
+1. **Sign Up** → Email/Google/Apple
+2. **Profile Setup** → Dietary preferences, allergies, health goals
+3. **Browse Home** → See personalized restaurant recommendations and food Menu
+4. **Chat with AI** → "What's a healthy breakfast option?"
+5. **Get Suggestions** → AI recommends based on profile
+6. **Snap Food Photo** → Camera analyzes nutrition
+7. **Order Food** → Add to cart, checkout
+
+### Health-Conscious Exploration
+1. **Open Floating Chat** → AI advisor always accessible
+2. **Ask Question** → "I'm diabetic, what can I eat?"
+3. **Get AI Response** → RAG-powered personalized advice
+4. **View Food Cards** → Visual recommendations with diet links
+5. **Click Quick Question** → "How can I increase protein?"
+6. **Receive Meal Plan** → AI suggests high-protein options
+7. **Save Favorites** → Like items for future recommendations
+
+### Food Analysis Flow
+1. **Take Photo of Meal** → Camera capture in chat
+2. **AI Processes Image** → Vision model recognizes food
+3. **Get Analysis** → Health score, calories, macros, warnings
+4. **Personalized Insights** → "Good for weight loss, avoid if allergic to nuts"
+5. **View Alternatives** → Similar but healthier options
+6. **Order Healthier Version** → One-click ordering
+
+---
+
+## UNIQUE VALUE PROPOSITIONS
+
+### AI-First Approach
+- Not just recommendations, but **intelligent nutrition coaching**
+- **RAG system** for evidence-based health advice
+- **Computer vision** for instant food analysis from photos
+- **Personalization** based on real health data, not just taste preferences
+
+### Health Integration
+- Considers **medical conditions** (diabetes, heart disease, allergies)
+- **Nutritional tracking** with every interaction
+- **Goal-oriented** (weight loss, muscle gain, maintenance)
+- **Restriction-aware** (kosher, halal, vegan, gluten-free)
+
+### Conversational Experience
+- **Natural language** queries, not just search bars
+- **Multi-modal** (text, image,real-time voice-ready architecture)
+- **Context-aware** conversations with memory
+- **Proactive suggestions** via quick questions
+
+### Vision-Powered
+- **Food recognition** from camera or uploads
+- **Instant nutrition** breakdown without manual entry
+- **Meal logging** simplified with photos
+- **Restaurant menu** digitization (future)
+
+### Continuous Learning
+- **Interaction tracking** (views, likes, orders, ratings)
+- **Recommendation improvement** from user behavior
+- **A/B testing ready** for algorithm optimization
+- **Feedback loops** for AI refinement
+
+---
+
+## ROADMAP & FUTURE FEATURES (from original vision)
+
+### Voice Conversation
+- **Local Language Support**: Igbo, Hausa, Yoruba (Nigerian languages)
+- **Voice Commands**: "Ndu, what should I eat for dinner?"
+- **Text-to-Speech**: AI responds audibly
+- **Accent Recognition**: Understanding regional dialects
+
+### Health Device Integration
+- **Heart Rate Monitor**: Sync from phone, smartwatch, fitness band
+- **Activity Data**: Steps, calories burned, sleep quality
+- **Real-time Adaptation**: Recommendations based on current vitals
+- **Fitness Goals**: Integrate with workout plans
+
+### Food Outlet Discovery
+- **Outlet Mapping**: Show where specific foods are sold
+- **Price Comparison**: Find best deals on same dishes
+- **Delivery Integration**: Order from multiple sources
+- **Availability Status**: Real-time stock updates
+
+### Advanced Transactions
+- **Offline Ordering**: Queue orders without internet
+- **Paper Receipts**: Physical confirmation for offline purchases
+- **Auto-Sync**: Resolve pending transactions when back online
+- **External Payment Gateway**: Secure third-party processing
+- **Transaction History**: Detailed purchase logs in dashboard
+
+### Real-Person Consultation
+- **Nutritionist Chat**: Connect with certified professionals
+- **Video Calls**: Face-to-face dietary consultations
+- **Appointment Booking**: Schedule sessions
+- **Progress Tracking**: Long-term health monitoring
+
+### Mobile App
+- **React Native**: iOS and Android native apps
+- **Push Notifications**: Meal reminders, order updates, health tips
+- **Offline Mode**: Browse cached data without connection
+- **Camera Integration**: Direct in-app food capture
+
+### Localization
+- **Multi-language**: Full Nigerian language support
+- **Currency**: Naira (₦) with internationalization ready
+- **Local Cuisines**: Nigerian dishes with cultural context
+- **Regional Preferences**: State-specific recommendations
+
+### Notifications & Alerts
+- **Email Receipts**: Transaction confirmations
+- **Push Notifications**: Order status, health tips, deals
+- **SMS Alerts**: OTP, important updates
+- **In-App Messages**: Chat notifications, recommendations
+
+---
+
+## DESIGN PHILOSOPHY
+
+### User-Centric
+- **Intuitive Navigation**: Zero learning curve
+- **Visual Hierarchy**: Clear information structure
+- **Accessibility**: Screen reader compatible, high contrast
+- **Performance**: \<2s page loads, \<500ms API responses
+
+### Health-First
+- **Transparency**: Clear nutritional information
+- **Education**: Explain health impacts, not just show data 
+- **Empowerment**: Give users control over dietary choices
+- **Safety**: Allergy warnings, restriction enforcement
+
+### AI-Enhanced, Not AI-Dominated
+- **Human-like Conversations**: Natural, friendly tone
+- **Explainable Recommendations**: Show why, not just what
+- **User Control**: Override AI suggestions
+- **Privacy**: Local processing where possible, encrypted data
+
+---
+
+## SECURITY & PRIVACY
+
+### Data Protection
+- **JWT Authentication**: Secure token-based sessions
+- **Password Hashing**: bcrypt encryption
+- **HTTPS Only**: Encrypted data transmission
+- **Environment Secrets**: .env file isolation
+- **SQL Injection Prevention**: ORM-based queries
+
+### User Privacy
+- **Minimal Data Collection**: Only necessary information
+- **Transparent Policies**: Clear privacy documentation
+- **Data Export**: Users can download their data
+- **Account Deletion**: Full data removal on request
+- **GDPR/CCPA Ready**: Compliance framework
+
+---
+
+## KEY METRICS & GOALS
+
+### Performance Targets
+- API Response: \<500ms (p95)
+- Frontend Load: \<2s (4G)
+- Database Queries: \<100ms (p95)
+- AI Chat Response: \<1s
+- Image Analysis: \<2s
+
+### User Engagement
+- Daily Active Users (DAU)
+- Chat Messages per User
+- Food Analyses per Day
+- Recommendation Click-Through Rate
+- Order Conversion Rate
+
+### Health Impact
+- Users Meeting Dietary Goals
+- Reduction in Allergen Exposure
+- Nutritional Diversity Score
+- User-Reported Health Improvements
+
+---
+
+## COMPETITIVE ADVANTAGES
+
+1. **AI-Powered Health Intelligence** - Not just restaurant discovery, but nutrition coaching
+2. **Multi-Modal Analysis** - Text, image, and voice (planned) input
+3. **Personalized at Scale** - Hybrid recommendation engine
+4. **Local Focus** - Nigerian languages and cuisines
+5. **Health Device Integration** - Wearable data for real-time recommendations (planned)
+6. **Offline Capability** - Queue orders without internet (planned)
+7. **RAG System** - Evidence-based nutrition advice from curated knowledge base
+8. **Computer Vision** - Instant food recognition and analysis
+
+---
+
+## EDUCATIONAL VALUE
+
+NutriDine is not just a food app—it's a **nutrition education platform**:
+- **AI Explanations**: Understand why foods are healthy/unhealthy
+- **Health Tips**: Blog, chat insights, personalized advice
+- **Goal Tracking**: Visual progress toward health objectives
+- **Community Knowledge**: User reviews and experiences
+- **Expert Integration**: (Planned) Professional nutritionist access
+
+---
+
+## FINAL VISION
+
+**NutriDine aims to be the closest companion for anyone seeking to improve their health through better food choices.** By combining cutting-edge AI with deep nutritional knowledge and local cultural understanding, we make healthy eating accessible, personalized, and sustainable for everyone—especially in Nigeria and beyond.
+
+**"Your AI Health Advisor & Food Examiner—Empowering Healthier Choices, One Meal at a Time."**
+
+---
+
+_Last Updated: 2025-11-24_
+_Current Version: v1.0 (MVP with RAG + Vision)_

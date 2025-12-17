@@ -1,0 +1,6876 @@
+[
+  {
+    "user_id": "ND-001",
+    "first_name": "Sani",
+    "last_name": "Garba",
+    "location": {
+      "city": "Kaduna",
+      "state": "Kaduna",
+      "country": "Nigeria",
+      "neighborhood": "Ungwan Sarki",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 29,
+      "gender": "Male",
+      "weight_kg": 85.0,
+      "height_cm": 178,
+      "bmi": 26.8,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Build muscle and strength",
+        "Joint pain reduction"
+      ],
+      "dietary_preferences": [
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1822,
+        "tdee_calories": 2824,
+        "target_calories": 3024,
+        "target_macros": {
+          "protein_g": 226,
+          "protein_percentage": 30,
+          "carbs_g": 151,
+          "carbs_percentage": 20,
+          "fat_g": 168,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-002",
+    "first_name": "Ngozi",
+    "last_name": "Nwachukwu",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Surulere",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 41,
+      "gender": "Female",
+      "weight_kg": 73.0,
+      "height_cm": 169,
+      "bmi": 25.6,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Vegetarian lifestyles",
+        "Low-sodium diets"
+      ],
+      "dietary_preference_details": {
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Soy",
+          "severity": "moderate",
+          "specific_types": [
+            "soybeans",
+            "soy sauce",
+            "tofu",
+            "edamame"
+          ],
+          "alternative_names": [
+            "soya"
+          ],
+          "hidden_sources": [
+            "Vegetable oil (may contain soy)",
+            "Soy sauce in marinades",
+            "Processed foods",
+            "Some vegetarian meat substitutes"
+          ],
+          "safe_alternatives": [
+            "Coconut aminos",
+            "Chickpeas"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1420,
+        "tdee_calories": 1952,
+        "target_calories": 1952,
+        "target_macros": {
+          "protein_g": 97,
+          "protein_percentage": 20,
+          "carbs_g": 244,
+          "carbs_percentage": 50,
+          "fat_g": 65,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "Vegetarian lifestyles",
+        "Low-sodium diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-003",
+    "first_name": "Fatima",
+    "last_name": "Ibrahim",
+    "location": {
+      "city": "Abuja",
+      "state": "FCT",
+      "country": "Nigeria",
+      "neighborhood": "Asokoro",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Pan-Nigerian",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 45,
+      "gender": "Female",
+      "weight_kg": 76.5,
+      "height_cm": 166,
+      "bmi": 27.8,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Weight loss",
+        "Boost energy and wellness",
+        "Diabetes management"
+      ],
+      "dietary_preferences": [
+        "Keto"
+      ],
+      "dietary_preference_details": {
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Peanuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "groundnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli snacks",
+            "Some Nigerian soups (groundnut soup)",
+            "Mixed nuts",
+            "Satay sauce"
+          ],
+          "safe_alternatives": [
+            "Sunflower butter",
+            "Tahini"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High blood pressure control"
+      ],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1416,
+        "tdee_calories": 2194,
+        "target_calories": 1694,
+        "target_macros": {
+          "protein_g": 105,
+          "protein_percentage": 25,
+          "carbs_g": 21,
+          "carbs_percentage": 5,
+          "fat_g": 131,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)",
+          "Vitamin B12 (nerve health)",
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)",
+          "Magnesium (ATP production)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Keto"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-004",
+    "first_name": "Amara",
+    "last_name": "Okoro",
+    "location": {
+      "city": "Port Harcourt",
+      "state": "Rivers",
+      "country": "Nigeria",
+      "neighborhood": "Rumuola",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 52,
+      "gender": "Female",
+      "weight_kg": 81.3,
+      "height_cm": 164,
+      "bmi": 30.2,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Cholesterol management"
+      ],
+      "dietary_preferences": [
+        "Vegetarian lifestyles"
+      ],
+      "dietary_preference_details": {
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Asthma"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1417,
+        "tdee_calories": 1948,
+        "target_calories": 1948,
+        "target_macros": {
+          "protein_g": 97,
+          "protein_percentage": 20,
+          "carbs_g": 243,
+          "carbs_percentage": 50,
+          "fat_g": 64,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "Vegetarian lifestyles"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-005",
+    "first_name": "Tolu",
+    "last_name": "Olatunji",
+    "location": {
+      "city": "Ibadan",
+      "state": "Oyo",
+      "country": "Nigeria",
+      "neighborhood": "Challenge",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 35,
+      "gender": "Male",
+      "weight_kg": 71.3,
+      "height_cm": 175,
+      "bmi": 23.3,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Heart disease prevention",
+        "Joint pain reduction"
+      ],
+      "dietary_preferences": [
+        "Paleo diets",
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Eggs",
+          "severity": "moderate",
+          "specific_types": [
+            "chicken eggs",
+            "duck eggs"
+          ],
+          "alternative_names": [],
+          "hidden_sources": [
+            "Baked goods",
+            "Moi-moi (egg optional)",
+            "Mayonnaise",
+            "Some pasta",
+            "Akara (egg sometimes added)"
+          ],
+          "safe_alternatives": [
+            "Flax eggs",
+            "Chia eggs",
+            "Applesauce (baking)"
+          ],
+          "cross_contamination_risk": "low",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1636,
+        "tdee_calories": 2249,
+        "target_calories": 2249,
+        "target_macros": {
+          "protein_g": 168,
+          "protein_percentage": 30,
+          "carbs_g": 112,
+          "carbs_percentage": 20,
+          "fat_g": 124,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Paleo diets",
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-006",
+    "first_name": "Jide",
+    "last_name": "Adewale",
+    "location": {
+      "city": "Kano",
+      "state": "Kano",
+      "country": "Nigeria",
+      "neighborhood": "Dala",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 42,
+      "gender": "Male",
+      "weight_kg": 80.5,
+      "height_cm": 180,
+      "bmi": 24.8,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Boost energy and wellness",
+        "Diabetes management"
+      ],
+      "dietary_preferences": [
+        "Vegan diets",
+        "Low-sodium diets"
+      ],
+      "dietary_preference_details": {
+        "Vegan diets": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish",
+            "Dairy",
+            "Eggs",
+            "Honey"
+          ],
+          "description": "Strictly plant-based diet",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1725,
+        "tdee_calories": 2673,
+        "target_calories": 2673,
+        "target_macros": {
+          "protein_g": 133,
+          "protein_percentage": 20,
+          "carbs_g": 334,
+          "carbs_percentage": 50,
+          "fat_g": 89,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)",
+          "Vitamin B12 (nerve health)",
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)",
+          "Magnesium (ATP production)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegan diets"
+      ],
+      "lifestyle": [
+        "Vegan diets",
+        "Low-sodium diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-007",
+    "first_name": "Kemi",
+    "last_name": "Ogunleye",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Ajah",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 31,
+      "gender": "Female",
+      "weight_kg": 60.1,
+      "height_cm": 172,
+      "bmi": 20.3,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Weight loss",
+        "Build muscle and strength"
+      ],
+      "dietary_preferences": [
+        "Mediterranean diets"
+      ],
+      "dietary_preference_details": {
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1360,
+        "tdee_calories": 2108,
+        "target_calories": 2308,
+        "target_macros": {
+          "protein_g": 201,
+          "protein_percentage": 35,
+          "carbs_g": 201,
+          "carbs_percentage": 35,
+          "fat_g": 76,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Mediterranean diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-008",
+    "first_name": "Emeka",
+    "last_name": "Eze",
+    "location": {
+      "city": "Enugu",
+      "state": "Enugu",
+      "country": "Nigeria",
+      "neighborhood": "New Haven",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 53,
+      "gender": "Male",
+      "weight_kg": 91.0,
+      "height_cm": 174,
+      "bmi": 30.1,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Diabetes management",
+        "Joint pain reduction",
+        "Heart disease prevention"
+      ],
+      "dietary_preferences": [
+        "Religious diets (Halal)",
+        "Vegetarian lifestyles"
+      ],
+      "dietary_preference_details": {
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        },
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Diabetes management"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1737,
+        "tdee_calories": 2388,
+        "target_calories": 2388,
+        "target_macros": {
+          "protein_g": 119,
+          "protein_percentage": 20,
+          "carbs_g": 298,
+          "carbs_percentage": 50,
+          "fat_g": 79,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "Vegetarian lifestyles"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-009",
+    "first_name": "Uche",
+    "last_name": "Nwachukwu",
+    "location": {
+      "city": "Port Harcourt",
+      "state": "Rivers",
+      "country": "Nigeria",
+      "neighborhood": "Rumuola",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 38,
+      "gender": "Male",
+      "weight_kg": 76.5,
+      "height_cm": 181,
+      "bmi": 23.4,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength",
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "High-protein diets",
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1711,
+        "tdee_calories": 2652,
+        "target_calories": 2852,
+        "target_macros": {
+          "protein_g": 213,
+          "protein_percentage": 30,
+          "carbs_g": 142,
+          "carbs_percentage": 20,
+          "fat_g": 158,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)",
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "High-protein diets",
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-010",
+    "first_name": "Aisha",
+    "last_name": "Adamu",
+    "location": {
+      "city": "Benin City",
+      "state": "Edo",
+      "country": "Nigeria",
+      "neighborhood": "Akenzua",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 30,
+      "gender": "Female",
+      "weight_kg": 68.9,
+      "height_cm": 160,
+      "bmi": 26.9,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Weight loss",
+        "Improve sleep quality"
+      ],
+      "dietary_preferences": [
+        "Keto"
+      ],
+      "dietary_preference_details": {
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Peanuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "groundnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli snacks",
+            "Some Nigerian soups (groundnut soup)",
+            "Mixed nuts",
+            "Satay sauce"
+          ],
+          "safe_alternatives": [
+            "Sunflower butter",
+            "Tahini"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1378,
+        "tdee_calories": 1894,
+        "target_calories": 1394,
+        "target_macros": {
+          "protein_g": 87,
+          "protein_percentage": 25,
+          "carbs_g": 17,
+          "carbs_percentage": 5,
+          "fat_g": 108,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Keto"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-011",
+    "first_name": "Chinedu",
+    "last_name": "Okoro",
+    "location": {
+      "city": "Abuja",
+      "state": "FCT",
+      "country": "Nigeria",
+      "neighborhood": "Maitama",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Pan-Nigerian",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 49,
+      "gender": "Male",
+      "weight_kg": 88.2,
+      "height_cm": 185,
+      "bmi": 25.8,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Cholesterol management",
+        "Heart disease prevention"
+      ],
+      "dietary_preferences": [
+        "Low-sodium diets",
+        "Mediterranean diets"
+      ],
+      "dietary_preference_details": {
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        },
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High cholesterol"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1798,
+        "tdee_calories": 2472,
+        "target_calories": 2472,
+        "target_macros": {
+          "protein_g": 154,
+          "protein_percentage": 25,
+          "carbs_g": 247,
+          "carbs_percentage": 40,
+          "fat_g": 96,
+          "fat_percentage": 35,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-sodium diets",
+        "Mediterranean diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-012",
+    "first_name": "Hauwa",
+    "last_name": "Yusuf",
+    "location": {
+      "city": "Kano",
+      "state": "Kano",
+      "country": "Nigeria",
+      "neighborhood": "Tarauni",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 58,
+      "gender": "Female",
+      "weight_kg": 87.4,
+      "height_cm": 156,
+      "bmi": 35.9,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Joint pain reduction"
+      ],
+      "dietary_preferences": [
+        "Religious diets (Halal)",
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Arthritis"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1398,
+        "tdee_calories": 1922,
+        "target_calories": 1922,
+        "target_macros": {
+          "protein_g": 144,
+          "protein_percentage": 30,
+          "carbs_g": 96,
+          "carbs_percentage": 20,
+          "fat_g": 106,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-013",
+    "first_name": "Ahmed",
+    "last_name": "Adamu",
+    "location": {
+      "city": "Ibadan",
+      "state": "Oyo",
+      "country": "Nigeria",
+      "neighborhood": "Ring Road",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 31,
+      "gender": "Male",
+      "weight_kg": 69.1,
+      "height_cm": 179,
+      "bmi": 21.6,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength"
+      ],
+      "dietary_preferences": [
+        "Paleo diets"
+      ],
+      "dietary_preference_details": {
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1659,
+        "tdee_calories": 2571,
+        "target_calories": 2771,
+        "target_macros": {
+          "protein_g": 207,
+          "protein_percentage": 30,
+          "carbs_g": 138,
+          "carbs_percentage": 20,
+          "fat_g": 153,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Paleo diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-014",
+    "first_name": "Precious",
+    "last_name": "Balogun",
+    "location": {
+      "city": "Enugu",
+      "state": "Enugu",
+      "country": "Nigeria",
+      "neighborhood": "Independence Layout",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 27,
+      "gender": "Female",
+      "weight_kg": 62.5,
+      "height_cm": 170,
+      "bmi": 21.6,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Boost energy and wellness",
+        "Weight loss"
+      ],
+      "dietary_preferences": [
+        "Low-carb diets",
+        "High-protein diets"
+      ],
+      "dietary_preference_details": {
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        },
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1391,
+        "tdee_calories": 2156,
+        "target_calories": 2156,
+        "target_macros": {
+          "protein_g": 161,
+          "protein_percentage": 30,
+          "carbs_g": 107,
+          "carbs_percentage": 20,
+          "fat_g": 119,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)",
+          "Magnesium (ATP production)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets",
+        "High-protein diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-015",
+    "first_name": "Bayo",
+    "last_name": "Olatunji",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Ikeja GRA",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 48,
+      "gender": "Male",
+      "weight_kg": 83.3,
+      "height_cm": 172,
+      "bmi": 28.2,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Stress reduction",
+        "Improve sleep quality"
+      ],
+      "dietary_preferences": [
+        "Vegetarian lifestyles",
+        "Religious diets (Halal)"
+      ],
+      "dietary_preference_details": {
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        },
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1673,
+        "tdee_calories": 2300,
+        "target_calories": 2300,
+        "target_macros": {
+          "protein_g": 115,
+          "protein_percentage": 20,
+          "carbs_g": 287,
+          "carbs_percentage": 50,
+          "fat_g": 76,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "Vegetarian lifestyles"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-016",
+    "first_name": "Ada",
+    "last_name": "Eze",
+    "location": {
+      "city": "Kaduna",
+      "state": "Kaduna",
+      "country": "Nigeria",
+      "neighborhood": "Barnawa",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 36,
+      "gender": "Female",
+      "weight_kg": 70.8,
+      "height_cm": 162,
+      "bmi": 27.0,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Heart disease prevention",
+        "Weight loss"
+      ],
+      "dietary_preferences": [
+        "Mediterranean diets",
+        "Keto"
+      ],
+      "dietary_preference_details": {
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        },
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Soy",
+          "severity": "moderate",
+          "specific_types": [
+            "soybeans",
+            "soy sauce",
+            "tofu",
+            "edamame"
+          ],
+          "alternative_names": [
+            "soya"
+          ],
+          "hidden_sources": [
+            "Vegetable oil (may contain soy)",
+            "Soy sauce in marinades",
+            "Processed foods",
+            "Some vegetarian meat substitutes"
+          ],
+          "safe_alternatives": [
+            "Coconut aminos",
+            "Chickpeas"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High blood pressure control"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1379,
+        "tdee_calories": 1896,
+        "target_calories": 1396,
+        "target_macros": {
+          "protein_g": 87,
+          "protein_percentage": 25,
+          "carbs_g": 17,
+          "carbs_percentage": 5,
+          "fat_g": 108,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)",
+          "Potassium (blood pressure regulation)",
+          "Magnesium (vascular health)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Mediterranean diets",
+        "Keto"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-017",
+    "first_name": "Musa",
+    "last_name": "Ibrahim",
+    "location": {
+      "city": "Benin City",
+      "state": "Edo",
+      "country": "Nigeria",
+      "neighborhood": "G.R.A.",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 55,
+      "gender": "Male",
+      "weight_kg": 94.7,
+      "height_cm": 176,
+      "bmi": 30.6,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Diabetes management",
+        "Cholesterol management"
+      ],
+      "dietary_preferences": [
+        "Low-sodium diets"
+      ],
+      "dietary_preference_details": {
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Diabetes management"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1777,
+        "tdee_calories": 2443,
+        "target_calories": 2443,
+        "target_macros": {
+          "protein_g": 183,
+          "protein_percentage": 30,
+          "carbs_g": 244,
+          "carbs_percentage": 40,
+          "fat_g": 81,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)",
+          "Vitamin B12 (nerve health)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-sodium diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-018",
+    "first_name": "Zainab",
+    "last_name": "Adamu",
+    "location": {
+      "city": "Ibadan",
+      "state": "Oyo",
+      "country": "Nigeria",
+      "neighborhood": "Bodija",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 50,
+      "gender": "Female",
+      "weight_kg": 85.0,
+      "height_cm": 159,
+      "bmi": 33.6,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Joint pain reduction",
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Religious diets (Halal)",
+        "Low-sodium diets"
+      ],
+      "dietary_preference_details": {
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Arthritis"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1432,
+        "tdee_calories": 1969,
+        "target_calories": 1969,
+        "target_macros": {
+          "protein_g": 147,
+          "protein_percentage": 30,
+          "carbs_g": 196,
+          "carbs_percentage": 40,
+          "fat_g": 65,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [],
+      "lifestyle": [
+        "Low-sodium diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-019",
+    "first_name": "Ikenna",
+    "last_name": "Maduka",
+    "location": {
+      "city": "Abuja",
+      "state": "FCT",
+      "country": "Nigeria",
+      "neighborhood": "Garki",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Pan-Nigerian",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 34,
+      "gender": "Male",
+      "weight_kg": 78.4,
+      "height_cm": 184,
+      "bmi": 23.2,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength"
+      ],
+      "dietary_preferences": [
+        "High-protein diets",
+        "Paleo diets"
+      ],
+      "dietary_preference_details": {
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        },
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Peanuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "groundnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli snacks",
+            "Some Nigerian soups (groundnut soup)",
+            "Mixed nuts",
+            "Satay sauce"
+          ],
+          "safe_alternatives": [
+            "Sunflower butter",
+            "Tahini"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1769,
+        "tdee_calories": 2741,
+        "target_calories": 2941,
+        "target_macros": {
+          "protein_g": 220,
+          "protein_percentage": 30,
+          "carbs_g": 147,
+          "carbs_percentage": 20,
+          "fat_g": 163,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "High-protein diets",
+        "Paleo diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-020",
+    "first_name": "Funke",
+    "last_name": "Ogunleye",
+    "location": {
+      "city": "Port Harcourt",
+      "state": "Rivers",
+      "country": "Nigeria",
+      "neighborhood": "GRA Phase 2",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 43,
+      "gender": "Female",
+      "weight_kg": 77.0,
+      "height_cm": 167,
+      "bmi": 27.6,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Weight loss",
+        "Improve sleep quality"
+      ],
+      "dietary_preferences": [
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Eggs",
+          "severity": "moderate",
+          "specific_types": [
+            "chicken eggs",
+            "duck eggs"
+          ],
+          "alternative_names": [],
+          "hidden_sources": [
+            "Baked goods",
+            "Moi-moi (egg optional)",
+            "Mayonnaise",
+            "Some pasta",
+            "Akara (egg sometimes added)"
+          ],
+          "safe_alternatives": [
+            "Flax eggs",
+            "Chia eggs",
+            "Applesauce (baking)"
+          ],
+          "cross_contamination_risk": "low",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High cholesterol"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1437,
+        "tdee_calories": 1975,
+        "target_calories": 1475,
+        "target_macros": {
+          "protein_g": 110,
+          "protein_percentage": 30,
+          "carbs_g": 73,
+          "carbs_percentage": 20,
+          "fat_g": 81,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-021",
+    "first_name": "Bayo",
+    "last_name": "Adewale",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Lekki Phase 1",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 30,
+      "gender": "Male",
+      "weight_kg": 73.6,
+      "height_cm": 188,
+      "bmi": 20.8,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Boost energy and wellness",
+        "Build muscle and strength"
+      ],
+      "dietary_preferences": [
+        "Keto",
+        "High-protein diets"
+      ],
+      "dietary_preference_details": {
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        },
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Soy",
+          "severity": "moderate",
+          "specific_types": [
+            "soybeans",
+            "soy sauce",
+            "tofu",
+            "edamame"
+          ],
+          "alternative_names": [
+            "soya"
+          ],
+          "hidden_sources": [
+            "Vegetable oil (may contain soy)",
+            "Soy sauce in marinades",
+            "Processed foods",
+            "Some vegetarian meat substitutes"
+          ],
+          "safe_alternatives": [
+            "Coconut aminos",
+            "Chickpeas"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1766,
+        "tdee_calories": 2737,
+        "target_calories": 2937,
+        "target_macros": {
+          "protein_g": 183,
+          "protein_percentage": 25,
+          "carbs_g": 36,
+          "carbs_percentage": 5,
+          "fat_g": 228,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)",
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Keto",
+        "High-protein diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-022",
+    "first_name": "Hauwa",
+    "last_name": "Balogun",
+    "location": {
+      "city": "Abuja",
+      "state": "FCT",
+      "country": "Nigeria",
+      "neighborhood": "Wuse 2",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Pan-Nigerian",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 38,
+      "gender": "Female",
+      "weight_kg": 65.5,
+      "height_cm": 173,
+      "bmi": 21.9,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Vegan diets",
+        "Mediterranean diets"
+      ],
+      "dietary_preference_details": {
+        "Vegan diets": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish",
+            "Dairy",
+            "Eggs",
+            "Honey"
+          ],
+          "description": "Strictly plant-based diet",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        },
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1385,
+        "tdee_calories": 1904,
+        "target_calories": 1904,
+        "target_macros": {
+          "protein_g": 119,
+          "protein_percentage": 25,
+          "carbs_g": 190,
+          "carbs_percentage": 40,
+          "fat_g": 74,
+          "fat_percentage": 35,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegan diets"
+      ],
+      "lifestyle": [
+        "Vegan diets",
+        "Mediterranean diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-023",
+    "first_name": "Sani",
+    "last_name": "Garba",
+    "location": {
+      "city": "Enugu",
+      "state": "Enugu",
+      "country": "Nigeria",
+      "neighborhood": "Independence Layout",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 44,
+      "gender": "Male",
+      "weight_kg": 81.9,
+      "height_cm": 177,
+      "bmi": 26.1,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Cholesterol management",
+        "Diabetes management",
+        "Joint pain reduction"
+      ],
+      "dietary_preferences": [
+        "Low-sodium diets",
+        "Vegetarian lifestyles"
+      ],
+      "dietary_preference_details": {
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        },
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Diabetes management"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1710,
+        "tdee_calories": 2351,
+        "target_calories": 2351,
+        "target_macros": {
+          "protein_g": 117,
+          "protein_percentage": 20,
+          "carbs_g": 293,
+          "carbs_percentage": 50,
+          "fat_g": 78,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "Low-sodium diets",
+        "Vegetarian lifestyles"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-024",
+    "first_name": "Amara",
+    "last_name": "Nwachukwu",
+    "location": {
+      "city": "Kano",
+      "state": "Kano",
+      "country": "Nigeria",
+      "neighborhood": "Nasarawo",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 60,
+      "gender": "Female",
+      "weight_kg": 89.2,
+      "height_cm": 158,
+      "bmi": 35.7,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Heart disease prevention",
+        "Joint pain reduction"
+      ],
+      "dietary_preferences": [
+        "Religious diets (Halal)"
+      ],
+      "dietary_preference_details": {
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High blood pressure control"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1418,
+        "tdee_calories": 1949,
+        "target_calories": 1949,
+        "target_macros": {
+          "protein_g": 146,
+          "protein_percentage": 30,
+          "carbs_g": 194,
+          "carbs_percentage": 40,
+          "fat_g": 64,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [],
+      "lifestyle": [],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-025",
+    "first_name": "Chinedu",
+    "last_name": "Adamu",
+    "location": {
+      "city": "Ibadan",
+      "state": "Oyo",
+      "country": "Nigeria",
+      "neighborhood": "Challenge",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 28,
+      "gender": "Male",
+      "weight_kg": 75.2,
+      "height_cm": 189,
+      "bmi": 21.1,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength",
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "Low-carb diets",
+        "Keto"
+      ],
+      "dietary_preference_details": {
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        },
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1798,
+        "tdee_calories": 2786,
+        "target_calories": 2986,
+        "target_macros": {
+          "protein_g": 186,
+          "protein_percentage": 25,
+          "carbs_g": 37,
+          "carbs_percentage": 5,
+          "fat_g": 232,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)",
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets",
+        "Keto"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-026",
+    "first_name": "Precious",
+    "last_name": "Okoro",
+    "location": {
+      "city": "Port Harcourt",
+      "state": "Rivers",
+      "country": "Nigeria",
+      "neighborhood": "Trans Amadi",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 35,
+      "gender": "Female",
+      "weight_kg": 67.9,
+      "height_cm": 165,
+      "bmi": 24.9,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Weight loss",
+        "Improve sleep quality",
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Paleo diets"
+      ],
+      "dietary_preference_details": {
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1374,
+        "tdee_calories": 1889,
+        "target_calories": 1889,
+        "target_macros": {
+          "protein_g": 141,
+          "protein_percentage": 30,
+          "carbs_g": 94,
+          "carbs_percentage": 20,
+          "fat_g": 104,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Paleo diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-027",
+    "first_name": "Jide",
+    "last_name": "Yusuf",
+    "location": {
+      "city": "Kaduna",
+      "state": "Kaduna",
+      "country": "Nigeria",
+      "neighborhood": "Barnawa",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 51,
+      "gender": "Male",
+      "weight_kg": 86.1,
+      "height_cm": 173,
+      "bmi": 28.8,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Heart disease prevention"
+      ],
+      "dietary_preferences": [
+        "Mediterranean diets",
+        "Low-sodium diets"
+      ],
+      "dietary_preference_details": {
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        },
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Eggs",
+          "severity": "moderate",
+          "specific_types": [
+            "chicken eggs",
+            "duck eggs"
+          ],
+          "alternative_names": [],
+          "hidden_sources": [
+            "Baked goods",
+            "Moi-moi (egg optional)",
+            "Mayonnaise",
+            "Some pasta",
+            "Akara (egg sometimes added)"
+          ],
+          "safe_alternatives": [
+            "Flax eggs",
+            "Chia eggs",
+            "Applesauce (baking)"
+          ],
+          "cross_contamination_risk": "low",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High cholesterol"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1692,
+        "tdee_calories": 2326,
+        "target_calories": 2326,
+        "target_macros": {
+          "protein_g": 145,
+          "protein_percentage": 25,
+          "carbs_g": 232,
+          "carbs_percentage": 40,
+          "fat_g": 90,
+          "fat_percentage": 35,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Mediterranean diets",
+        "Low-sodium diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-028",
+    "first_name": "Zainab",
+    "last_name": "Garba",
+    "location": {
+      "city": "Benin City",
+      "state": "Edo",
+      "country": "Nigeria",
+      "neighborhood": "G.R.A.",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 47,
+      "gender": "Female",
+      "weight_kg": 80.5,
+      "height_cm": 161,
+      "bmi": 31.1,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Diabetes management",
+        "Cholesterol management"
+      ],
+      "dietary_preferences": [
+        "Vegetarian lifestyles",
+        "Religious diets (Halal)"
+      ],
+      "dietary_preference_details": {
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        },
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Diabetes management"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1415,
+        "tdee_calories": 1945,
+        "target_calories": 1945,
+        "target_macros": {
+          "protein_g": 97,
+          "protein_percentage": 20,
+          "carbs_g": 243,
+          "carbs_percentage": 50,
+          "fat_g": 64,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)",
+          "Vitamin B12 (nerve health)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "Vegetarian lifestyles"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-029",
+    "first_name": "Musa",
+    "last_name": "Balogun",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Surulere",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 33,
+      "gender": "Male",
+      "weight_kg": 79.9,
+      "height_cm": 183,
+      "bmi": 23.9,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength",
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "High-protein diets"
+      ],
+      "dietary_preference_details": {
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Peanuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "groundnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli snacks",
+            "Some Nigerian soups (groundnut soup)",
+            "Mixed nuts",
+            "Satay sauce"
+          ],
+          "safe_alternatives": [
+            "Sunflower butter",
+            "Tahini"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1782,
+        "tdee_calories": 2762,
+        "target_calories": 2962,
+        "target_macros": {
+          "protein_g": 259,
+          "protein_percentage": 35,
+          "carbs_g": 259,
+          "carbs_percentage": 35,
+          "fat_g": 98,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)",
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "High-protein diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-030",
+    "first_name": "Ngozi",
+    "last_name": "Adewale",
+    "location": {
+      "city": "Ibadan",
+      "state": "Oyo",
+      "country": "Nigeria",
+      "neighborhood": "Ring Road",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 54,
+      "gender": "Female",
+      "weight_kg": 88.0,
+      "height_cm": 155,
+      "bmi": 36.6,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Joint pain reduction",
+        "Heart disease prevention"
+      ],
+      "dietary_preferences": [
+        "Keto",
+        "Vegan diets"
+      ],
+      "dietary_preference_details": {
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        },
+        "Vegan diets": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish",
+            "Dairy",
+            "Eggs",
+            "Honey"
+          ],
+          "description": "Strictly plant-based diet",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Arthritis"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1417,
+        "tdee_calories": 1948,
+        "target_calories": 1948,
+        "target_macros": {
+          "protein_g": 121,
+          "protein_percentage": 25,
+          "carbs_g": 24,
+          "carbs_percentage": 5,
+          "fat_g": 151,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegan diets"
+      ],
+      "lifestyle": [
+        "Keto",
+        "Vegan diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-031",
+    "first_name": "Ahmed",
+    "last_name": "Ogunleye",
+    "location": {
+      "city": "Kano",
+      "state": "Kano",
+      "country": "Nigeria",
+      "neighborhood": "Dala",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 39,
+      "gender": "Male",
+      "weight_kg": 77.0,
+      "height_cm": 186,
+      "bmi": 22.3,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Improve sleep quality",
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Low-carb diets",
+        "Paleo diets"
+      ],
+      "dietary_preference_details": {
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        },
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Soy",
+          "severity": "moderate",
+          "specific_types": [
+            "soybeans",
+            "soy sauce",
+            "tofu",
+            "edamame"
+          ],
+          "alternative_names": [
+            "soya"
+          ],
+          "hidden_sources": [
+            "Vegetable oil (may contain soy)",
+            "Soy sauce in marinades",
+            "Processed foods",
+            "Some vegetarian meat substitutes"
+          ],
+          "safe_alternatives": [
+            "Coconut aminos",
+            "Chickpeas"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1742,
+        "tdee_calories": 2395,
+        "target_calories": 2395,
+        "target_macros": {
+          "protein_g": 179,
+          "protein_percentage": 30,
+          "carbs_g": 119,
+          "carbs_percentage": 20,
+          "fat_g": 133,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets",
+        "Paleo diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-032",
+    "first_name": "Kemi",
+    "last_name": "Ibrahim",
+    "location": {
+      "city": "Enugu",
+      "state": "Enugu",
+      "country": "Nigeria",
+      "neighborhood": "New Haven",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 49,
+      "gender": "Female",
+      "weight_kg": 82.2,
+      "height_cm": 168,
+      "bmi": 29.1,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Cholesterol management"
+      ],
+      "dietary_preferences": [
+        "Low-sodium diets",
+        "Mediterranean diets"
+      ],
+      "dietary_preference_details": {
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        },
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High cholesterol"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1466,
+        "tdee_calories": 2015,
+        "target_calories": 2015,
+        "target_macros": {
+          "protein_g": 125,
+          "protein_percentage": 25,
+          "carbs_g": 201,
+          "carbs_percentage": 40,
+          "fat_g": 78,
+          "fat_percentage": 35,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-sodium diets",
+        "Mediterranean diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-033",
+    "first_name": "Tolu",
+    "last_name": "Nwachukwu",
+    "location": {
+      "city": "Port Harcourt",
+      "state": "Rivers",
+      "country": "Nigeria",
+      "neighborhood": "GRA Phase 2",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 25,
+      "gender": "Male",
+      "weight_kg": 72.8,
+      "height_cm": 190,
+      "bmi": 20.2,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength"
+      ],
+      "dietary_preferences": [
+        "High-protein diets",
+        "Vegetarian lifestyles"
+      ],
+      "dietary_preference_details": {
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        },
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1795,
+        "tdee_calories": 2782,
+        "target_calories": 2982,
+        "target_macros": {
+          "protein_g": 260,
+          "protein_percentage": 35,
+          "carbs_g": 260,
+          "carbs_percentage": 35,
+          "fat_g": 99,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "High-protein diets",
+        "Vegetarian lifestyles"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-034",
+    "first_name": "Aisha",
+    "last_name": "Maduka",
+    "location": {
+      "city": "Abuja",
+      "state": "FCT",
+      "country": "Nigeria",
+      "neighborhood": "Maitama",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Pan-Nigerian",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 34,
+      "gender": "Female",
+      "weight_kg": 64.0,
+      "height_cm": 175,
+      "bmi": 20.9,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Weight loss",
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "Vegan diets",
+        "Keto"
+      ],
+      "dietary_preference_details": {
+        "Vegan diets": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish",
+            "Dairy",
+            "Eggs",
+            "Honey"
+          ],
+          "description": "Strictly plant-based diet",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        },
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Eggs",
+          "severity": "moderate",
+          "specific_types": [
+            "chicken eggs",
+            "duck eggs"
+          ],
+          "alternative_names": [],
+          "hidden_sources": [
+            "Baked goods",
+            "Moi-moi (egg optional)",
+            "Mayonnaise",
+            "Some pasta",
+            "Akara (egg sometimes added)"
+          ],
+          "safe_alternatives": [
+            "Flax eggs",
+            "Chia eggs",
+            "Applesauce (baking)"
+          ],
+          "cross_contamination_risk": "low",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1402,
+        "tdee_calories": 2173,
+        "target_calories": 2173,
+        "target_macros": {
+          "protein_g": 135,
+          "protein_percentage": 25,
+          "carbs_g": 27,
+          "carbs_percentage": 5,
+          "fat_g": 169,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)",
+          "Magnesium (ATP production)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegan diets"
+      ],
+      "lifestyle": [
+        "Vegan diets",
+        "Keto"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-035",
+    "first_name": "Emeka",
+    "last_name": "Okoro",
+    "location": {
+      "city": "Kaduna",
+      "state": "Kaduna",
+      "country": "Nigeria",
+      "neighborhood": "Ungwan Sarki",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 50,
+      "gender": "Male",
+      "weight_kg": 89.8,
+      "height_cm": 171,
+      "bmi": 30.7,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Diabetes management",
+        "Heart disease prevention"
+      ],
+      "dietary_preferences": [
+        "Religious diets (Halal)"
+      ],
+      "dietary_preference_details": {
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High blood pressure control"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1721,
+        "tdee_calories": 2366,
+        "target_calories": 2366,
+        "target_macros": {
+          "protein_g": 177,
+          "protein_percentage": 30,
+          "carbs_g": 236,
+          "carbs_percentage": 40,
+          "fat_g": 78,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)",
+          "Vitamin B12 (nerve health)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [],
+      "lifestyle": [],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-036",
+    "first_name": "Fatima",
+    "last_name": "Olatunji",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Ikeja GRA",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 57,
+      "gender": "Female",
+      "weight_kg": 85.3,
+      "height_cm": 160,
+      "bmi": 33.3,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Joint pain reduction",
+        "Cholesterol management"
+      ],
+      "dietary_preferences": [
+        "Paleo diets",
+        "Low-sodium diets"
+      ],
+      "dietary_preference_details": {
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Arthritis"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1407,
+        "tdee_calories": 1934,
+        "target_calories": 1934,
+        "target_macros": {
+          "protein_g": 145,
+          "protein_percentage": 30,
+          "carbs_g": 96,
+          "carbs_percentage": 20,
+          "fat_g": 107,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Paleo diets",
+        "Low-sodium diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-037",
+    "first_name": "Ikenna",
+    "last_name": "Garba",
+    "location": {
+      "city": "Benin City",
+      "state": "Edo",
+      "country": "Nigeria",
+      "neighborhood": "Akenzua",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 41,
+      "gender": "Male",
+      "weight_kg": 80.4,
+      "height_cm": 182,
+      "bmi": 24.3,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Improve sleep quality",
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "Mediterranean diets"
+      ],
+      "dietary_preference_details": {
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1741,
+        "tdee_calories": 2698,
+        "target_calories": 2698,
+        "target_macros": {
+          "protein_g": 168,
+          "protein_percentage": 25,
+          "carbs_g": 269,
+          "carbs_percentage": 40,
+          "fat_g": 104,
+          "fat_percentage": 35,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)",
+          "Magnesium (ATP production)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Mediterranean diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-038",
+    "first_name": "Ada",
+    "last_name": "Yusuf",
+    "location": {
+      "city": "Ibadan",
+      "state": "Oyo",
+      "country": "Nigeria",
+      "neighborhood": "Bodija",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 29,
+      "gender": "Female",
+      "weight_kg": 60.5,
+      "height_cm": 170,
+      "bmi": 20.9,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength"
+      ],
+      "dietary_preferences": [
+        "High-protein diets",
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Peanuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "groundnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli snacks",
+            "Some Nigerian soups (groundnut soup)",
+            "Mixed nuts",
+            "Satay sauce"
+          ],
+          "safe_alternatives": [
+            "Sunflower butter",
+            "Tahini"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Soy",
+          "severity": "moderate",
+          "specific_types": [
+            "soybeans",
+            "soy sauce",
+            "tofu",
+            "edamame"
+          ],
+          "alternative_names": [
+            "soya"
+          ],
+          "hidden_sources": [
+            "Vegetable oil (may contain soy)",
+            "Soy sauce in marinades",
+            "Processed foods",
+            "Some vegetarian meat substitutes"
+          ],
+          "safe_alternatives": [
+            "Coconut aminos",
+            "Chickpeas"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1361,
+        "tdee_calories": 2109,
+        "target_calories": 2309,
+        "target_macros": {
+          "protein_g": 173,
+          "protein_percentage": 30,
+          "carbs_g": 115,
+          "carbs_percentage": 20,
+          "fat_g": 128,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "High-protein diets",
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-039",
+    "first_name": "Uche",
+    "last_name": "Adewale",
+    "location": {
+      "city": "Enugu",
+      "state": "Enugu",
+      "country": "Nigeria",
+      "neighborhood": "Independence Layout",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 47,
+      "gender": "Male",
+      "weight_kg": 85.0,
+      "height_cm": 175,
+      "bmi": 27.8,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Weight loss",
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Keto"
+      ],
+      "dietary_preference_details": {
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High cholesterol"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1713,
+        "tdee_calories": 2355,
+        "target_calories": 1855,
+        "target_macros": {
+          "protein_g": 115,
+          "protein_percentage": 25,
+          "carbs_g": 23,
+          "carbs_percentage": 5,
+          "fat_g": 144,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Keto"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-040",
+    "first_name": "Precious",
+    "last_name": "Eze",
+    "location": {
+      "city": "Kano",
+      "state": "Kano",
+      "country": "Nigeria",
+      "neighborhood": "Tarauni",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 32,
+      "gender": "Female",
+      "weight_kg": 72.8,
+      "height_cm": 164,
+      "bmi": 27.1,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "Religious diets (Halal)",
+        "Paleo diets"
+      ],
+      "dietary_preference_details": {
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        },
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Eggs",
+          "severity": "moderate",
+          "specific_types": [
+            "chicken eggs",
+            "duck eggs"
+          ],
+          "alternative_names": [],
+          "hidden_sources": [
+            "Baked goods",
+            "Moi-moi (egg optional)",
+            "Mayonnaise",
+            "Some pasta",
+            "Akara (egg sometimes added)"
+          ],
+          "safe_alternatives": [
+            "Flax eggs",
+            "Chia eggs",
+            "Applesauce (baking)"
+          ],
+          "cross_contamination_risk": "low",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1432,
+        "tdee_calories": 2219,
+        "target_calories": 2219,
+        "target_macros": {
+          "protein_g": 166,
+          "protein_percentage": 30,
+          "carbs_g": 110,
+          "carbs_percentage": 20,
+          "fat_g": 123,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)",
+          "Magnesium (ATP production)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [],
+      "lifestyle": [
+        "Paleo diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-041",
+    "first_name": "Chinedu",
+    "last_name": "Balogun",
+    "location": {
+      "city": "Abuja",
+      "state": "FCT",
+      "country": "Nigeria",
+      "neighborhood": "Asokoro",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Pan-Nigerian",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 52,
+      "gender": "Male",
+      "weight_kg": 90.1,
+      "height_cm": 180,
+      "bmi": 27.8,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Heart disease prevention",
+        "Diabetes management"
+      ],
+      "dietary_preferences": [
+        "Low-sodium diets",
+        "Vegan diets"
+      ],
+      "dietary_preference_details": {
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        },
+        "Vegan diets": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish",
+            "Dairy",
+            "Eggs",
+            "Honey"
+          ],
+          "description": "Strictly plant-based diet",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Diabetes management"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1771,
+        "tdee_calories": 2435,
+        "target_calories": 2435,
+        "target_macros": {
+          "protein_g": 121,
+          "protein_percentage": 20,
+          "carbs_g": 304,
+          "carbs_percentage": 50,
+          "fat_g": 81,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)",
+          "Vitamin B12 (nerve health)",
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegan diets"
+      ],
+      "lifestyle": [
+        "Low-sodium diets",
+        "Vegan diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-042",
+    "first_name": "Funke",
+    "last_name": "Adamu",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Ajah",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 37,
+      "gender": "Female",
+      "weight_kg": 69.5,
+      "height_cm": 172,
+      "bmi": 23.5,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Weight loss",
+        "Improve sleep quality"
+      ],
+      "dietary_preferences": [
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1424,
+        "tdee_calories": 1958,
+        "target_calories": 1958,
+        "target_macros": {
+          "protein_g": 146,
+          "protein_percentage": 30,
+          "carbs_g": 97,
+          "carbs_percentage": 20,
+          "fat_g": 108,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-043",
+    "first_name": "Musa",
+    "last_name": "Ibrahim",
+    "location": {
+      "city": "Port Harcourt",
+      "state": "Rivers",
+      "country": "Nigeria",
+      "neighborhood": "Rumuola",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "South-South cuisine",
+        "Ijaw cuisine",
+        "Rivers cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 40,
+      "gender": "Male",
+      "weight_kg": 76.2,
+      "height_cm": 187,
+      "bmi": 21.8,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength",
+        "Cholesterol management"
+      ],
+      "dietary_preferences": [
+        "High-protein diets",
+        "Mediterranean diets"
+      ],
+      "dietary_preference_details": {
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        },
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Soy",
+          "severity": "moderate",
+          "specific_types": [
+            "soybeans",
+            "soy sauce",
+            "tofu",
+            "edamame"
+          ],
+          "alternative_names": [
+            "soya"
+          ],
+          "hidden_sources": [
+            "Vegetable oil (may contain soy)",
+            "Soy sauce in marinades",
+            "Processed foods",
+            "Some vegetarian meat substitutes"
+          ],
+          "safe_alternatives": [
+            "Coconut aminos",
+            "Chickpeas"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1735,
+        "tdee_calories": 2689,
+        "target_calories": 2889,
+        "target_macros": {
+          "protein_g": 252,
+          "protein_percentage": 35,
+          "carbs_g": 252,
+          "carbs_percentage": 35,
+          "fat_g": 96,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)",
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "High-protein diets",
+        "Mediterranean diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-044",
+    "first_name": "Zainab",
+    "last_name": "Ogunleye",
+    "location": {
+      "city": "Kaduna",
+      "state": "Kaduna",
+      "country": "Nigeria",
+      "neighborhood": "Barnawa",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine",
+        "Fulani cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 53,
+      "gender": "Female",
+      "weight_kg": 83.9,
+      "height_cm": 163,
+      "bmi": 31.6,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Joint pain reduction",
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Religious diets (Halal)"
+      ],
+      "dietary_preference_details": {
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Arthritis"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1431,
+        "tdee_calories": 1967,
+        "target_calories": 1967,
+        "target_macros": {
+          "protein_g": 147,
+          "protein_percentage": 30,
+          "carbs_g": 196,
+          "carbs_percentage": 40,
+          "fat_g": 65,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [],
+      "lifestyle": [],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-045",
+    "first_name": "Jide",
+    "last_name": "Yusuf",
+    "location": {
+      "city": "Ibadan",
+      "state": "Oyo",
+      "country": "Nigeria",
+      "neighborhood": "Challenge",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Western Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 36,
+      "gender": "Male",
+      "weight_kg": 82.5,
+      "height_cm": 178,
+      "bmi": 26.0,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "Paleo diets",
+        "Keto"
+      ],
+      "dietary_preference_details": {
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        },
+        "Keto": {
+          "carb_limit_g": 50,
+          "description": "Very low-carb, high-fat diet for ketosis",
+          "allowed_foods": [
+            "Fatty meats",
+            "Fish",
+            "Eggs",
+            "Leafy greens",
+            "Nuts",
+            "Oils"
+          ],
+          "foods_to_limit": [
+            "All grains",
+            "Most fruits",
+            "Legumes",
+            "Sugar",
+            "Starchy vegetables"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Peanuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "groundnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli snacks",
+            "Some Nigerian soups (groundnut soup)",
+            "Mixed nuts",
+            "Satay sauce"
+          ],
+          "safe_alternatives": [
+            "Sunflower butter",
+            "Tahini"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        },
+        {
+          "allergen": "Shellfish",
+          "severity": "high",
+          "specific_types": [
+            "shrimp",
+            "crab",
+            "lobster",
+            "crayfish"
+          ],
+          "alternative_names": [
+            "prawns",
+            "crayfish (ede)"
+          ],
+          "hidden_sources": [
+            "Dried crayfish in soups",
+            "Seafood stock",
+            "Some Asian seasonings",
+            "Cross-contamination in seafood restaurants"
+          ],
+          "safe_alternatives": [
+            "Fish",
+            "Chicken",
+            "Beef"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1762,
+        "tdee_calories": 2731,
+        "target_calories": 2731,
+        "target_macros": {
+          "protein_g": 170,
+          "protein_percentage": 25,
+          "carbs_g": 34,
+          "carbs_percentage": 5,
+          "fat_g": 212,
+          "fat_percentage": 70,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)",
+          "Magnesium (ATP production)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Paleo diets",
+        "Keto"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-046",
+    "first_name": "Amara",
+    "last_name": "Garba",
+    "location": {
+      "city": "Benin City",
+      "state": "Edo",
+      "country": "Nigeria",
+      "neighborhood": "Akenzua",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Edo cuisine",
+        "South-South cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 42,
+      "gender": "Female",
+      "weight_kg": 74.4,
+      "height_cm": 169,
+      "bmi": 26.0,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Weight loss",
+        "Heart disease prevention",
+        "Cholesterol management"
+      ],
+      "dietary_preferences": [
+        "Vegetarian lifestyles",
+        "Low-sodium diets"
+      ],
+      "dietary_preference_details": {
+        "Vegetarian lifestyles": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish"
+          ],
+          "description": "Plant-based diet with dairy and eggs",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Eggs"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-sodium diets": {
+          "sodium_limit_mg": 2000,
+          "description": "Restricts sodium for blood pressure management",
+          "allowed_foods": [
+            "Fresh foods",
+            "Unsalted preparations"
+          ],
+          "foods_to_limit": [
+            "Processed foods",
+            "Stock cubes (use sparingly)",
+            "Canned foods"
+          ]
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Eggs",
+          "severity": "moderate",
+          "specific_types": [
+            "chicken eggs",
+            "duck eggs"
+          ],
+          "alternative_names": [],
+          "hidden_sources": [
+            "Baked goods",
+            "Moi-moi (egg optional)",
+            "Mayonnaise",
+            "Some pasta",
+            "Akara (egg sometimes added)"
+          ],
+          "safe_alternatives": [
+            "Flax eggs",
+            "Chia eggs",
+            "Applesauce (baking)"
+          ],
+          "cross_contamination_risk": "low",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "High blood pressure control"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1429,
+        "tdee_calories": 1964,
+        "target_calories": 1464,
+        "target_macros": {
+          "protein_g": 89,
+          "protein_percentage": 20,
+          "carbs_g": 183,
+          "carbs_percentage": 50,
+          "fat_g": 48,
+          "fat_percentage": 30,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Omega-3 fatty acids (heart health)",
+          "Potassium (blood pressure)",
+          "Fiber (cholesterol management)",
+          "Coenzyme Q10 (heart function)",
+          "Potassium (blood pressure regulation)",
+          "Magnesium (vascular health)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegetarian lifestyles"
+      ],
+      "lifestyle": [
+        "Vegetarian lifestyles",
+        "Low-sodium diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-047",
+    "first_name": "Sani",
+    "last_name": "Maduka",
+    "location": {
+      "city": "Lagos",
+      "state": "Lagos",
+      "country": "Nigeria",
+      "neighborhood": "Lekki Phase 1",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Yoruba cuisine",
+        "Nigerian fusion",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 46,
+      "gender": "Male",
+      "weight_kg": 84.7,
+      "height_cm": 174,
+      "bmi": 28.0,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Improve sleep quality"
+      ],
+      "dietary_preferences": [
+        "Low-carb diets",
+        "Religious diets (Halal)"
+      ],
+      "dietary_preference_details": {
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        },
+        "Religious diets (Halal)": {
+          "excludes": [
+            "Pork",
+            "Alcohol",
+            "Non-halal meat"
+          ],
+          "description": "Follows Islamic dietary laws",
+          "allowed_foods": [
+            "Halal meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Grains"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Gluten",
+          "severity": "moderate",
+          "specific_types": [
+            "wheat",
+            "barley",
+            "rye"
+          ],
+          "alternative_names": [
+            "wheat flour",
+            "semolina"
+          ],
+          "hidden_sources": [
+            "Wheat flour in swallows (Amala)",
+            "Bread and pastries",
+            "Pasta",
+            "Some seasonings and stock cubes",
+            "Beer"
+          ],
+          "safe_alternatives": [
+            "Rice flour",
+            "Cassava flour",
+            "Corn flour",
+            "Yam flour"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1709,
+        "tdee_calories": 2349,
+        "target_calories": 2349,
+        "target_macros": {
+          "protein_g": 176,
+          "protein_percentage": 30,
+          "carbs_g": 117,
+          "carbs_percentage": 20,
+          "fat_g": 130,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [
+        "Religious diets (Halal)"
+      ],
+      "ethical": [],
+      "lifestyle": [
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-048",
+    "first_name": "Hauwa",
+    "last_name": "Okoro",
+    "location": {
+      "city": "Abuja",
+      "state": "FCT",
+      "country": "Nigeria",
+      "neighborhood": "Garki",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Pan-Nigerian",
+        "International"
+      ]
+    },
+    "health_profile": {
+      "age": 56,
+      "gender": "Female",
+      "weight_kg": 86.8,
+      "height_cm": 157,
+      "bmi": 35.2,
+      "bmi_category": "Obese",
+      "health_goals": [
+        "Diabetes management",
+        "Joint pain reduction"
+      ],
+      "dietary_preferences": [
+        "Mediterranean diets",
+        "Vegan diets"
+      ],
+      "dietary_preference_details": {
+        "Mediterranean diets": {
+          "description": "Heart-healthy diet with whole foods and healthy fats",
+          "allowed_foods": [
+            "Fish",
+            "Olive oil",
+            "Vegetables",
+            "Fruits",
+            "Whole grains",
+            "Legumes"
+          ],
+          "foods_to_limit": [
+            "Red meat",
+            "Processed foods"
+          ]
+        },
+        "Vegan diets": {
+          "excludes": [
+            "Meat",
+            "Poultry",
+            "Fish",
+            "Dairy",
+            "Eggs",
+            "Honey"
+          ],
+          "description": "Strictly plant-based diet",
+          "allowed_foods": [
+            "Vegetables",
+            "Fruits",
+            "Grains",
+            "Legumes",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Dairy",
+          "severity": "moderate",
+          "specific_types": [
+            "milk",
+            "cheese",
+            "yogurt",
+            "butter",
+            "cream"
+          ],
+          "alternative_names": [
+            "milk products",
+            "lactose"
+          ],
+          "hidden_sources": [
+            "Butter in pastries",
+            "Milk in bread",
+            "Powdered milk in soups",
+            "Ghee (clarified butter)",
+            "Some seasonings"
+          ],
+          "safe_alternatives": [
+            "Coconut milk",
+            "Almond milk",
+            "Oat milk"
+          ],
+          "cross_contamination_risk": "moderate",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "Diabetes management"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1408,
+        "tdee_calories": 1936,
+        "target_calories": 1936,
+        "target_macros": {
+          "protein_g": 121,
+          "protein_percentage": 25,
+          "carbs_g": 193,
+          "carbs_percentage": 40,
+          "fat_g": 75,
+          "fat_percentage": 35,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Vitamin D (bone and joint health)",
+          "Omega-3 fatty acids (anti-inflammatory)",
+          "Calcium (bone health)",
+          "Vitamin C (collagen synthesis)",
+          "Chromium (blood sugar regulation)",
+          "Magnesium (insulin sensitivity)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [
+        "Vegan diets"
+      ],
+      "lifestyle": [
+        "Mediterranean diets",
+        "Vegan diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-049",
+    "first_name": "Tolu",
+    "last_name": "Ogunleye",
+    "location": {
+      "city": "Enugu",
+      "state": "Enugu",
+      "country": "Nigeria",
+      "neighborhood": "New Haven",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Igbo cuisine",
+        "Eastern Nigerian"
+      ]
+    },
+    "health_profile": {
+      "age": 22,
+      "gender": "Male",
+      "weight_kg": 67.5,
+      "height_cm": 185,
+      "bmi": 19.7,
+      "bmi_category": "Normal weight",
+      "health_goals": [
+        "Build muscle and strength",
+        "Boost energy and wellness"
+      ],
+      "dietary_preferences": [
+        "High-protein diets",
+        "Low-carb diets"
+      ],
+      "dietary_preference_details": {
+        "High-protein diets": {
+          "protein_target_multiplier": 2.0,
+          "description": "Emphasizes protein for muscle building and satiety",
+          "allowed_foods": [
+            "Lean meats",
+            "Fish",
+            "Eggs",
+            "Dairy",
+            "Legumes",
+            "Protein supplements"
+          ],
+          "foods_to_limit": []
+        },
+        "Low-carb diets": {
+          "carb_limit_g": 100,
+          "description": "Restricts carbohydrates to promote fat burning",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Eggs",
+            "Non-starchy vegetables",
+            "Healthy fats"
+          ],
+          "foods_to_limit": [
+            "Swallows",
+            "Rice",
+            "Bread",
+            "Pasta",
+            "Sugary foods"
+          ]
+        }
+      },
+      "food_allergies": [],
+      "food_intolerances": [],
+      "medical_conditions": [],
+      "medications": [],
+      "activity_level": "moderate",
+      "calculated_needs": {
+        "bmr_calories": 1726,
+        "tdee_calories": 2675,
+        "target_calories": 2875,
+        "target_macros": {
+          "protein_g": 215,
+          "protein_percentage": 30,
+          "carbs_g": 143,
+          "carbs_percentage": 20,
+          "fat_g": 159,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": [
+          "Protein (muscle synthesis)",
+          "Creatine (strength and power)",
+          "Vitamin D (muscle function)",
+          "Magnesium (muscle recovery)",
+          "Iron (oxygen transport)",
+          "B-vitamins (energy metabolism)"
+        ]
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "High-protein diets",
+        "Low-carb diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  },
+  {
+    "user_id": "ND-050",
+    "first_name": "Ngozi",
+    "last_name": "Nwachukwu",
+    "location": {
+      "city": "Kano",
+      "state": "Kano",
+      "country": "Nigeria",
+      "neighborhood": "Nasarawo",
+      "timezone": "Africa/Lagos",
+      "regional_cuisines": [
+        "Northern Nigerian",
+        "Hausa cuisine"
+      ]
+    },
+    "health_profile": {
+      "age": 40,
+      "gender": "Female",
+      "weight_kg": 71.9,
+      "height_cm": 166,
+      "bmi": 26.1,
+      "bmi_category": "Overweight",
+      "health_goals": [
+        "Stress reduction"
+      ],
+      "dietary_preferences": [
+        "Paleo diets"
+      ],
+      "dietary_preference_details": {
+        "Paleo diets": {
+          "excludes": [
+            "Grains",
+            "Legumes",
+            "Dairy",
+            "Processed foods"
+          ],
+          "description": "Based on presumed ancient human diet",
+          "allowed_foods": [
+            "Meat",
+            "Fish",
+            "Vegetables",
+            "Fruits",
+            "Nuts",
+            "Seeds"
+          ],
+          "foods_to_limit": []
+        }
+      },
+      "food_allergies": [
+        {
+          "allergen": "Nuts",
+          "severity": "high",
+          "specific_types": [
+            "peanuts",
+            "tree nuts",
+            "cashews",
+            "almonds",
+            "walnuts"
+          ],
+          "alternative_names": [
+            "groundnuts",
+            "kuli-kuli (peanut-based)"
+          ],
+          "hidden_sources": [
+            "Groundnut oil",
+            "Kuli-kuli (groundnut cake)",
+            "Some soups with groundnut base",
+            "Asian sauces (satay)"
+          ],
+          "safe_alternatives": [
+            "Sunflower seeds",
+            "Pumpkin seeds (egusi)"
+          ],
+          "cross_contamination_risk": "high",
+          "confirmed_date": "2024-01-01",
+          "reaction_history": []
+        }
+      ],
+      "food_intolerances": [],
+      "medical_conditions": [
+        "None"
+      ],
+      "medications": [],
+      "activity_level": "light",
+      "calculated_needs": {
+        "bmr_calories": 1395,
+        "tdee_calories": 1918,
+        "target_calories": 1918,
+        "target_macros": {
+          "protein_g": 143,
+          "protein_percentage": 30,
+          "carbs_g": 95,
+          "carbs_percentage": 20,
+          "fat_g": 106,
+          "fat_percentage": 50,
+          "fiber_g_min": 30
+        },
+        "micronutrient_focus": []
+      }
+    },
+    "dietary_restrictions": {
+      "religious": [],
+      "ethical": [],
+      "lifestyle": [
+        "Paleo diets"
+      ],
+      "temporary": []
+    },
+    "privacy_settings": {
+      "data_sharing_consent": true,
+      "anonymized_research": false,
+      "profile_visibility": "private"
+    },
+    "embeddings": {
+      "profile_embedding": null,
+      "preferences_embedding": null,
+      "goals_embedding": null,
+      "embedding_model": "text-embedding-004",
+      "last_embedding_update": null
+    }
+  }
+]
