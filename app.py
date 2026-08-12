@@ -13,7 +13,6 @@ if current_dir not in sys.path:
 
 try:
     from models.hybrid_recommender import HybridRecommender
-    from models.ai_health_advisor import HealthAdvisorV2
     from utils.data_loader import DataLoader
     from utils.preprocessing import DataPreprocessor
 except ImportError as e:
@@ -142,9 +141,15 @@ def main():
     recommender.fit(users, items, interactions)
     print("   ✓ Models trained successfully")
     
-    # Initialize AI health advisor
+    # Initialize AI health advisor (optional — needs the heavy AI/LLM stack)
     print("\n4. Initializing AI Health Advisor...")
-    health_advisor = HealthAdvisorV2(use_groq=True, use_gemini=True)
+    try:
+        from models.ai_health_advisor import HealthAdvisorV2
+        health_advisor = HealthAdvisorV2(use_groq=True, use_gemini=True)
+    except Exception as e:
+        print(f"   ⚠ Health Advisor unavailable (missing AI/LLM dependencies): {e}")
+        print("   Running recommendation demo without AI health insights.")
+        health_advisor = None
     
     # Check for API keys
     groq_key = os.getenv('GROQ_API_KEY', '')
@@ -189,6 +194,9 @@ def main():
         print("\n🧬 Analyzing health benefits (Top 5)...")
         health_insights = []
         for rec in recommendations:
+            if health_advisor is None:
+                health_insights.append({})
+                continue
             # Using sync version
             try:
                 insight = health_advisor.analyze_food_item_sync(rec, user)
@@ -280,6 +288,9 @@ def main():
         print("   Generating quick health insights...")
         health_insights = []
         for rec in display_recs:
+            if health_advisor is None:
+                health_insights.append({})
+                continue
             # Assuming analyze_food_item_sync can run a "lite" version or just accept that it runs fully
             insight = health_advisor.analyze_food_item_sync(rec, user)
             health_insights.append(insight)
@@ -288,7 +299,7 @@ def main():
                               show_health=True, health_insights=health_insights)
         
         # Ask if user wants detailed CHI analysis
-        if groq_key or gemini_key:
+        if (groq_key or gemini_key) and health_advisor is not None:
             chi_analysis = input("\nWould you like detailed CHI health analysis from Groq/Gemini for the top 3 items? (y/n): ").strip().lower()
             if chi_analysis == 'y' and display_recs:
                 print("\n Generating CHI Health Analysis...")
@@ -318,7 +329,7 @@ def main():
         
         # Show meal plan advice
         meal_plan = input("\nWould you like overall meal plan health advice based on these options? (y/n): ").strip().lower()
-        if meal_plan == 'y' and recommendations:
+        if meal_plan == 'y' and recommendations and health_advisor is not None:
             # Use top 5 for meal plan context
             advice = health_advisor.generate_meal_plan_advice_sync(recommendations[:5], user)
             
@@ -372,103 +383,7 @@ def main():
                     if similar_user:
                         print(f"  - {similar_user['name']} (Similarity: {similarity:.2f})")
 
-
-        @app.post("/api/db/users", tags=["Database - Users"], summary="Create new user (DB)")
-async def create_user_db(
-    name: str = Body(...),
-    email: Optional[str] = Body(None),
-    db: Session = Depends(get_db)
-):
-    \"\"\"Create a new user in the database\"\"\"
-    return await db_create_user(name, email, db)
-
-
-@app.get("/api/db/users/{user_id}", tags=["Database - Users"], summary="Get user profile (DB)")
-async def get_user_db(user_id: str, db: Session = Depends(get_db)):
-    \"\"\"Get user profile from database\"\"\"
-    return await db_get_user_profile(user_id, db)
-
-
-@app.get("/api/db/users/{user_id}/ratings", tags=["Database - Users"], 
-         summary="Get user ratings (DB)")
-async def get_user_ratings_db(user_id: str, db: Session = Depends(get_db)):
-    \"\"\"Get all ratings from a user\"\"\"
-    return await db_get_user_ratings(user_id, db)
-
-
-@app.post("/api/db/items", tags=["Database - Items"], summary="Create food item (DB)")
-async def create_food_item_db(
-    name: str = Body(...),
-    restaurant: str = Body(...),
-    cuisine: str = Body(...),
-    category: str = Body(...),
-    db: Session = Depends(get_db)
-):
-    \"\"\"Create a new food item in the database\"\"\"
-    return await db_create_food_item(name, restaurant, cuisine, category, db)
-
-
-@app.get("/api/db/items/{item_id}", tags=["Database - Items"],
-         summary="Get food item (DB)")
-async def get_food_item_db(item_id: str, db: Session = Depends(get_db)):
-    \"\"\"Get detailed food item info from database\"\"\"
-    return await db_get_food_item_details(item_id, db)
-
-
-@app.get("/api/db/items/search", tags=["Database - Items"],
-         summary="Search food items (DB)")
-async def search_food_items_db(
-    cuisine: Optional[str] = Query(None),
-    restaurant: Optional[str] = Query(None),
-    dietary_tag: Optional[str] = Query(None),
-    db: Session = Depends(get_db)
-):
-    \"\"\"Search food items in database\"\"\"
-    return await db_search_food_items(db, cuisine, restaurant, dietary_tag)
-
-
-@app.post("/api/db/ratings", tags=["Database - Ratings"],
-         summary="Rate food item (DB)")
-async def rate_item_db(
-    user_id: str = Body(...),
-    item_id: str = Body(...),
-    rating: int = Body(..., ge=1, le=5),
-    review: Optional[str] = Body(None),
-    db: Session = Depends(get_db)
-):
-    \"\"\"Rate a food item in the database\"\"\"
-    return await db_rate_food_item(user_id, item_id, rating, review, db)
-
-
-@app.get("/api/db/items/{item_id}/ratings", tags=["Database - Ratings"],
-         summary="Get item ratings (DB)")
-async def get_item_ratings_db(item_id: str, db: Session = Depends(get_db)):
-    \"\"\"Get all ratings for a food item\"\"\"
-    return await db_get_food_item_ratings(item_id, db)
-
-
-@app.post("/api/db/cache/analysis", tags=["Database - Cache"],
-         summary="Cache analysis (DB)")
-async def cache_analysis_db(
-    food_name: str = Body(...),
-    analysis_data: dict = Body(...),
-    expires_hours: int = Body(default=24),
-    db: Session = Depends(get_db)
-):
-    \"\"\"Cache AI analysis result\"\"\"
-    return await db_cache_analysis(food_name, analysis_data, expires_hours, db)
-
-
-@app.get("/api/db/cache/analysis/{food_name}", tags=["Database - Cache"],
-         summary="Get cached analysis (DB)")
-async def get_cached_analysis_db(food_name: str, db: Session = Depends(get_db)):
-
-
-    \"\"\"Get cached analysis result\"\"\"   
-    
-    return await db_get_cached_analysis(food_name, db) 
-
-     if __name__ == "__main__":
+if __name__ == "__main__":
     try:
         main()
     except KeyboardInterrupt:

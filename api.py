@@ -24,7 +24,6 @@ load_dotenv()
 
 # Import recommendation system modules
 from models.hybrid_recommender import HybridRecommender
-from models.ai_health_advisor import HealthAdvisor
 from utils.data_loader import DataLoader
 from utils.preprocessing import DataPreprocessor
 
@@ -264,17 +263,18 @@ def get_recommender() -> HybridRecommender:
     return _recommender
 
 
-def get_health_advisor() -> HealthAdvisor:
+def get_health_advisor() -> "HealthAdvisor":
     """Get or initialize the health advisor"""
     global _health_advisor
     if _health_advisor is None:
+        from models.ai_health_advisor import HealthAdvisor
         logger.info("Initializing health advisor...")
         groq_key = os.getenv('GROQ_API_KEY', '')
         gemini_key = os.getenv('GEMINI_API_KEY', '')
-        
+
         use_groq = bool(groq_key)
         use_gemini = bool(gemini_key)
-        
+
         _health_advisor = HealthAdvisor(use_groq=use_groq, use_gemini=use_gemini)
         logger.info(f"Health advisor initialized (Groq: {use_groq}, Gemini: {use_gemini})")
     
