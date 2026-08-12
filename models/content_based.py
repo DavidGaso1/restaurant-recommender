@@ -17,6 +17,8 @@ class ContentBasedRecommender:
         self.item_id_map = {}
         self.reverse_item_map = {}
         self.tfidf_vectorizer = TfidfVectorizer(max_features=100)
+        # Memoizes whether a preference set can be matched anywhere in the catalog
+        self._satisfiable_cache = {}
         
     def fit(self, items, users, interactions):
         """
@@ -158,32 +160,44 @@ class ContentBasedRecommender:
         user = next((u for u in users if u['user_id'] == user_id), None)
         if not user or item_id not in self.item_features:
             return True
-        
+
         item = self.item_features[item_id]
-        
-        # Check dietary preferences
-        dietary_prefs = user.get('dietary_preferences', [])
-        item_tags = item.get('dietary_tags', [])
-        
-        for pref in dietary_prefs:
-            if pref not in item_tags and pref != 'none':
-                return False
-        
-        # Check allergies
+
+        # Hard rejects: allergies and disliked ingredients are never served
         allergies = user.get('allergies', [])
-        ingredients = item.get('ingredients', [])
-        
+        ingredients = [i.lower() for i in item.get('ingredients', [])]
         for allergy in allergies:
-            if allergy.lower() in [ing.lower() for ing in ingredients]:
+            if allergy.lower() in ingredients:
                 return False
-        
-        # Check disliked ingredients
+
         dislikes = user.get('disliked_ingredients', [])
         for dislike in dislikes:
-            if dislike.lower() in [ing.lower() for ing in ingredients]:
+            if dislike.lower() in ingredients:
                 return False
-        
-        return True
+
+        # Soft filter: a dietary preference must match at least one of the item's
+        # tags. An item is only rejected when the preference is actually
+        # satisfiable in the catalog — otherwise (e.g. a 'paleo' preference with
+        # no paleo-tagged item) every candidate would be filtered out and the
+        # user would get nothing.
+        prefs = [p for p in user.get('dietary_preferences', []) if p != 'none']
+        if not prefs:
+            return True
+        item_tags = item.get('dietary_tags', [])
+        if any(p in item_tags for p in prefs):
+            return True
+        return not self._preferences_satisfiable(user_id, prefs)
+
+    def _preferences_satisfiable(self, user_id, prefs):
+        """Whether any item in the catalog matches at least one of the prefs"""
+        key = f"{user_id}|{','.join(sorted(prefs))}"
+        if key not in self._satisfiable_cache:
+            satisfiable = any(
+                any(p in item.get('dietary_tags', []) for p in prefs)
+                for item in self.item_features.values()
+            )
+            self._satisfiable_cache[key] = satisfiable
+        return self._satisfiable_cache[key]
     
     def recommend(self, user_id, users, top_n=10, filter_dietary=True):
         """
