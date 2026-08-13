@@ -2,6 +2,11 @@
 
 A sophisticated AI-powered restaurant recommendation system with personalized dining suggestions, health-conscious analysis, location-based recommendations, and intelligent machine learning algorithms.
 
+> **Repository split:** this is the restaurant recommendation engine. The AI Health
+> Advisor (RAG nutrition analysis) lives in
+> [`ai-nutrition-advisor`](https://github.com/DavidGaso1/ai-nutrition-advisor) and the
+> multilingual voice agent lives in [`nutrivoice`](https://github.com/DavidGaso1/nutrivoice).
+
 ---
 
 ## ✨ Key Features
@@ -9,7 +14,7 @@ A sophisticated AI-powered restaurant recommendation system with personalized di
 - **🎯 Smart Recommendations** - Hybrid algorithm combining collaborative filtering + content-based filtering
 - **📍 Location-Based** - Restaurant recommendations based on user location (Abuja, Nigeria)
 - **⏰ Time-Aware** - Cuisine suggestions based on time of day and day of week
-- **❤️ Health-Conscious** - AI Health Advisor with RAG (Retrieval-Augmented Generation) for personalized nutrition
+- **❤️ Health-Conscious** - Integrates with the AI Health Advisor (separate repo) for personalized nutrition
 - **🥗 Menu Analysis** - Analyze restaurant menus for allergens, dietary restrictions, and preferences
 - **📊 Real-time Learning** - Learns from user interactions (views, likes, orders, ratings)
 - **⚡ High Performance** - < 500ms API response times, optimized database queries
@@ -22,7 +27,7 @@ A sophisticated AI-powered restaurant recommendation system with personalized di
 |-------|-----------| 
 | **Backend** | FastAPI, SQLAlchemy, PostgreSQL, Uvicorn |
 | **Frontend** | React 18, Vite, Tailwind CSS, Zustand |
-| **AI/ML** | Groq API, Google Gemini, ChromaDB (RAG), FastEmbed |
+| **AI/ML** | scikit-learn (collaborative + content-based filtering) |
 | **Restaurant Analyzer** | Location filtering, Time-based scoring, Dietary restrictions |
 | **DevOps** | Docker, Docker Compose |
 | **Database** | PostgreSQL 15+, SQLite (development) |
@@ -32,13 +37,7 @@ A sophisticated AI-powered restaurant recommendation system with personalized di
 ## 📁 Project Structure
 
 ```
-restaurant-recommendation-system/
-├── 📂 AI-Health-Advisor/           # RAG-based nutrition advisor
-│   └── Code/
-│       ├── ai_health_advisor.py    # Main health advisor
-│       ├── vector_db_rag.py        # RAG engine
-│       └── data/                   # Nutrition knowledge base
-├── 📂 config/                      # Configuration files
+restaurant-recommender/
 ├── 📂 data/                        # Consolidated data
 │   ├── users.json                  # 58 user profiles (ND-format)
 │   ├── restaurants.json            # 72 food items with locations
@@ -47,16 +46,14 @@ restaurant-recommendation-system/
 ├── 📂 frontend/                    # React application
 ├── 📂 models/                      # ML models & algorithms
 │   ├── hybrid_recommender.py       # Hybrid recommendation
-│   ├── ai_health_advisor.py        # AI advisor wrapper
+│   ├── content_based.py            # Content-based filtering
 │   └── collaborative_filtering.py  # CF algorithm
 ├── 📂 scripts/                     # Utility & deployment scripts
-│   ├── consolidate_data.py         # Data migration
 │   ├── init_db.py                  # Database setup
 │   └── *.sh                        # Shell scripts
 ├── 📂 tests/                       # Test files
 │   ├── test_api.py
-│   ├── test_database.py
-│   └── test_ai_advisor.py
+│   └── test_database.py
 ├── 📂 utils/                       # Utility modules
 ├── api.py                          # FastAPI application
 ├── restaurant_analyzer.py          # Location/time-based analyzer
@@ -77,8 +74,8 @@ Python 3.8+ | PostgreSQL 12+ | Node.js 14+
 
 ```bash
 # 1. Clone and setup
-git clone <repository>
-cd restaurant-recommendation-system
+git clone https://github.com/DavidGaso1/restaurant-recommender.git
+cd restaurant-recommender
 python3 -m venv .venv
 source .venv/bin/activate
 
@@ -123,9 +120,12 @@ cd frontend && npm install && npm run dev
 |--------|----------|---------|
 | `GET` | `/health` | Server health check |
 | `POST` | `/api/recommendations` | Get personalized recommendations |
-| `POST` | `/api/analyze/food` | AI health analysis of food |
-| `POST` | `/api/analyze/image` | Food recognition from image |
-| `POST` | `/api/chat` | Chat with AI Health Advisor |
+| `GET` | `/api/items` | List/search food items |
+| `GET` | `/api/users` | List user profiles |
+
+> **Note:** health-analysis endpoints (`/api/analyze/*`, `/api/chat`) were moved to
+> [`ai-nutrition-advisor`](https://github.com/DavidGaso1/ai-nutrition-advisor) and
+> return `501 Not Implemented` here when that package isn't installed.
 
 ---
 
@@ -159,12 +159,9 @@ analysis = analyzer.analyze_menu_for_user("Mama Put Kitchen", "ND-001")
 
 ## 🧠 AI Health Advisor
 
-RAG-powered nutrition advisor with:
+The RAG-powered nutrition advisor was split into its own repository:
 
-- **Nigerian Food Database** - Comprehensive nutrition data
-- **Allergen Detection** - With severity levels and hidden sources
-- **Personalized Advice** - Based on health goals and preferences
-- **Multi-LLM Support** - Groq and Gemini APIs
+👉 [`ai-nutrition-advisor`](https://github.com/DavidGaso1/ai-nutrition-advisor) — Nigerian food database, allergen detection, personalized advice, and multi-LLM support (Groq + Gemini).
 
 ---
 
@@ -206,16 +203,12 @@ RAG-powered nutrition advisor with:
 # 1. Seed a throwaway SQLite database (tests need sample data)
 python scripts/init_db.py
 
-# 2. Run the automated test suite (36 tests)
+# 2. Run the automated test suite (33 tests)
 python -m pytest -v
 
 # Manually exercise the restaurant analyzer
 python restaurant_analyzer.py
 ```
-
-> **Note:** `tests/test_ai_advisor.py` is a manual smoke script that calls
-> Groq/Gemini directly and is excluded from the automated suite. The automated
-> suite covers the rule-based health analysis paths without API keys.
 
 ---
 
@@ -223,10 +216,6 @@ python restaurant_analyzer.py
 
 **Required in `.env`:**
 ```env
-# AI APIs
-GROQ_API_KEY=your_groq_key
-GEMINI_API_KEY=your_gemini_key
-
 # Database
 DATABASE_URL=postgresql://user:pass@localhost/restaurant_recommendation
 
@@ -252,7 +241,7 @@ docker-compose up -d
 
 ## 📋 Requirements
 
-- Python 3.8+ (3.12 recommended for PyTorch support)
+- Python 3.9+ (3.11/3.12 recommended)
 - PostgreSQL 12+ or SQLite
 - Node.js 14+
 - 512MB RAM minimum
@@ -267,7 +256,5 @@ MIT License
 
 ## 🙏 Acknowledgments
 
-- AI-powered analysis by Groq & Google Gemini
-- ChromaDB for vector storage
-- FastEmbed for embeddings
 - Built with FastAPI & React
+- scikit-learn for the recommendation engine

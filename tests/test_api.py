@@ -108,99 +108,6 @@ class TestRecommendationEndpoints:
         assert response.status_code in [200, 400]
 
 
-class TestHealthAnalysisEndpoints:
-    """Test health analysis endpoints"""
-    
-    def test_analyze_food(self):
-        """Test food analysis endpoint"""
-        payload = {
-            "food_item": {
-                "item_id": "food_test",
-                "name": "Test Pizza",
-                "restaurant": "Test Restaurant",
-                "cuisine": "Italian",
-                "category": "Pizza",
-                "dietary_tags": ["vegetarian"],
-                "ingredients": ["tomato", "mozzarella"],
-                "nutrition": {
-                    "calories": 250,
-                    "protein": 12,
-                    "carbs": 35,
-                    "fat": 8
-                }
-            },
-            "analysis_depth": "standard"
-        }
-        response = client.post("/api/analyze/food", json=payload)
-        assert response.status_code == 200
-        data = response.json()
-        assert data["food_name"] == "Test Pizza"
-        assert "health_score" in data
-        assert "nutritional_highlights" in data
-        assert "health_benefits" in data
-        assert "considerations" in data
-        assert "analysis_source" in data
-    
-    def test_analyze_food_different_depths(self):
-        """Test food analysis with different depth levels"""
-        payload = {
-            "food_item": {
-                "item_id": "food_test",
-                "name": "Test Salad",
-                "restaurant": "Health Kitchen",
-                "cuisine": "Mediterranean",
-                "category": "Salad",
-                "dietary_tags": ["vegetarian", "vegan"],
-                "ingredients": ["lettuce", "tomato", "olive-oil"],
-                "nutrition": {
-                    "calories": 150,
-                    "protein": 5,
-                    "carbs": 20,
-                    "fat": 6
-                }
-            },
-            "analysis_depth": "detailed"
-        }
-        response = client.post("/api/analyze/food", json=payload)
-        assert response.status_code == 200
-    
-    def test_analyze_meal_plan(self):
-        """Test meal plan analysis endpoint"""
-        payload = {
-            "items": [
-                {
-                    "item_id": "food_001",
-                    "name": "Grilled Chicken",
-                    "restaurant": "Health Kitchen",
-                    "cuisine": "Mediterranean",
-                    "category": "Main",
-                    "dietary_tags": [],
-                    "ingredients": ["chicken"],
-                    "nutrition": {
-                        "calories": 200,
-                        "protein": 30,
-                        "carbs": 0,
-                        "fat": 8
-                    }
-                }
-            ],
-            "user_profile": {
-                "user_id": "user_001",
-                "name": "Alice",
-                "dietary_preferences": ["none"],
-                "allergies": [],
-                "favorite_cuisines": ["Mediterranean"],
-                "disliked_ingredients": []
-            },
-            "timeframe": "daily"
-        }
-        response = client.post("/api/analyze/meal-plan", json=payload)
-        assert response.status_code == 200
-        data = response.json()
-        assert "overall_balance" in data
-        assert "health_tips" in data
-
-
 class TestDataManagementEndpoints:
     """Test data management endpoints"""
     
@@ -372,8 +279,8 @@ class TestPerformance:
 class TestIntegration:
     """Integration tests for complete workflows"""
 
-    def test_workflow_get_recommendations_and_analyze(self):
-        """Test workflow: get recommendations then analyze one"""
+    def test_workflow_get_recommendations_and_details(self):
+        """Test workflow: get recommendations then fetch item details"""
         # 1. Get recommendations
         payload = {
             "user_id": "user_001",
@@ -382,23 +289,13 @@ class TestIntegration:
         response = client.post("/api/recommendations", json=payload)
         assert response.status_code == 200
         recs_data = response.json()
-        
-        # 2. If we got recommendations, analyze the first one
+
+        # 2. If we got recommendations, fetch the first item's details
         if recs_data["recommendations"]:
             item = recs_data["recommendations"][0]
-            
-            # Get full item details
             response = client.get(f"/api/items/{item['item_id']}")
             assert response.status_code == 200
-            item_data = response.json()
-            
-            # Analyze it
-            analysis_payload = {
-                "food_item": item_data,
-                "analysis_depth": "standard"
-            }
-            response = client.post("/api/analyze/food", json=analysis_payload)
-            assert response.status_code == 200
+            assert response.json()["item_id"] == item["item_id"]
 
 
 # ==================== Run Tests ====================

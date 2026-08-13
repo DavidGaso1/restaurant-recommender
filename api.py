@@ -4,10 +4,6 @@ Provides endpoints for recommendations, health analysis, and data management
 """
 
 
-import sys
-print(f"DEBUG: sys.executable: {sys.executable}")
-print(f"DEBUG: sys.path: {sys.path}")
-
 from fastapi import FastAPI, HTTPException, Depends, Query, Path, Body, status, UploadFile, File, Header
 
 from fastapi.middleware.cors import CORSMiddleware
@@ -264,10 +260,25 @@ def get_recommender() -> HybridRecommender:
 
 
 def get_health_advisor() -> "HealthAdvisor":
-    """Get or initialize the health advisor"""
+    """Get or initialize the health advisor.
+
+    The AI Health Advisor was split out into its own repository
+    (https://github.com/DavidGaso1/ai-nutrition-advisor) and is no longer
+    bundled with this app. Health-analysis endpoints return 501 unless the
+    advisor package is installed separately.
+    """
     global _health_advisor
     if _health_advisor is None:
-        from models.ai_health_advisor import HealthAdvisor
+        try:
+            from models.ai_health_advisor import HealthAdvisor
+        except ImportError as exc:
+            raise HTTPException(
+                status_code=status.HTTP_501_NOT_IMPLEMENTED,
+                detail=(
+                    "The AI Health Advisor is not bundled with this repository. "
+                    "See https://github.com/DavidGaso1/ai-nutrition-advisor."
+                ),
+            ) from exc
         logger.info("Initializing health advisor...")
         groq_key = os.getenv('GROQ_API_KEY', '')
         gemini_key = os.getenv('GEMINI_API_KEY', '')

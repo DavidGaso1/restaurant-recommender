@@ -4,9 +4,9 @@ Analyzes user profiles and recommends restaurants based on:
 - Location and user address
 - Time of day and day of week
 - User dietary preferences and health needs
-- AI Health Advisor recommendations
 
-Integrates with AI-Health-Advisor for nutrition-aware recommendations.
+Health/nutrition analysis is provided by the separate
+[ai-nutrition-advisor](https://github.com/DavidGaso1/ai-nutrition-advisor) repository.
 """
 
 import json
@@ -17,12 +17,6 @@ from pathlib import Path
 from typing import Dict, List, Any, Optional, Tuple
 from dataclasses import dataclass, field
 import math
-
-
-# Add AI-Health-Advisor to path for imports
-AI_ADVISOR_PATH = Path(__file__).parent / "AI-Health-Advisor" / "Code"
-if str(AI_ADVISOR_PATH) not in sys.path:
-    sys.path.insert(0, str(AI_ADVISOR_PATH))
 
 
 @dataclass

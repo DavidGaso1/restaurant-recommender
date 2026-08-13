@@ -1,7 +1,0 @@
-{
-  "name": "NutriVoice AI Nigeria",
-  "description": "A professional voice agent for nutritional consultations, appointment booking, and healthy food ordering in Nigeria. Supports English, Igbo, Hausa, and Yoruba.",
-  "requestFramePermissions": [
-    "microphone"
-  ]
-}
