@@ -86,13 +86,16 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # 3. Configure environment
-cp config/.env .env
-# Edit .env with your API keys (GROQ_API_KEY, GEMINI_API_KEY)
+# Create a .env with the keys listed under ⚙️ Configuration below.
+# No .env is committed to the repo for security.
 
-# 4. Start backend
+# 4. Initialize and seed the SQLite database (development)
+python scripts/init_db.py
+
+# 5. Start backend
 uvicorn api:app --reload
 
-# 5. Start frontend (new terminal)
+# 6. Start frontend (new terminal)
 cd frontend && npm install && npm run dev
 ```
 
@@ -200,12 +203,19 @@ RAG-powered nutrition advisor with:
 ## 🧪 Running Tests
 
 ```bash
-# Run all tests
-python -m pytest tests/ -v
+# 1. Seed a throwaway SQLite database (tests need sample data)
+python scripts/init_db.py
 
-# Test restaurant analyzer
+# 2. Run the automated test suite (36 tests)
+python -m pytest -v
+
+# Manually exercise the restaurant analyzer
 python restaurant_analyzer.py
 ```
+
+> **Note:** `tests/test_ai_advisor.py` is a manual smoke script that calls
+> Groq/Gemini directly and is excluded from the automated suite. The automated
+> suite covers the rule-based health analysis paths without API keys.
 
 ---
 
