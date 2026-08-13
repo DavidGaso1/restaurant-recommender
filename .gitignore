@@ -50,3 +50,16 @@ htmlcov/
 
 # Logs
 *.log
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local env/cache artifacts
+cache/
+*/cache/

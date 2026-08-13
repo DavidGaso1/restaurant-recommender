@@ -11,7 +11,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 # Add project root to path
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 
 # Load environment variables
 load_dotenv()
@@ -116,7 +116,7 @@ def seed_interactions(db, interactions_data: list):
 
 def load_sample_data():
     """Load sample data from JSON files"""
-    data_dir = Path(__file__).parent / "data"
+    data_dir = Path(__file__).parent.parent / "data"
     
     # Load users
     with open(data_dir / "sample_users.json") as f:

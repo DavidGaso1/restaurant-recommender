@@ -16,6 +16,8 @@ _AI_CODE_DIR = os.path.join(
     'AI-Health-Advisor', 'Code'
 )
 if _AI_CODE_DIR not in sys.path:
-    sys.path.insert(0, _AI_CODE_DIR)
+    # Append (rather than prepend) so the nested AI-Health-Advisor/Code/utils.py
+    # does not shadow the repository-root ``utils`` package during tests.
+    sys.path.append(_AI_CODE_DIR)
 
 from ai_health_advisor import HealthAdvisor, HealthAdvisorV2  # noqa: E402
