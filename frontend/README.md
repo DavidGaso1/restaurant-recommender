@@ -126,7 +126,7 @@ TailwindCSS is configured with custom utilities:
 ## Performance Optimizations
 
 - Lazy loading with React Router
-- Image optimization with placeholder URLs
+- Lazy-loaded images and route-level code splitting
 - Axios request/response interceptors
 - Local storage for auth tokens
 - CSS purging for production build

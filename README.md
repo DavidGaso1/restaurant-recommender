@@ -123,9 +123,9 @@ cd frontend && npm install && npm run dev
 | `GET` | `/api/items` | List/search food items |
 | `GET` | `/api/users` | List user profiles |
 
-> **Note:** health-analysis endpoints (`/api/analyze/*`, `/api/chat`) were moved to
-> [`ai-nutrition-advisor`](https://github.com/DavidGaso1/ai-nutrition-advisor) and
-> return `501 Not Implemented` here when that package isn't installed.
+> **Note:** health-analysis and nutrition advice are handled by the dedicated
+> [`ai-nutrition-advisor`](https://github.com/DavidGaso1/ai-nutrition-advisor) service.
+> This repository focuses on the restaurant recommendation engine.
 
 ---
 
