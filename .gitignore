@@ -63,3 +63,13 @@ frontend/node_modules/
 # Local env/cache artifacts
 cache/
 */cache/
+
+# Cloudflare tunnel / deployment config (contains infra details, not for VCS)
+.cloudflare/
+*.env.cloudflare
+
+# Downloaded model caches and generated artifacts
+fastembed_cache/
+**/vector_db/
+**/scraped_nutrition/
+**/history/

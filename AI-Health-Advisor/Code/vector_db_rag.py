@@ -23,7 +23,7 @@ from langchain_groq import ChatGroq
 from langchain_core.messages import HumanMessage, SystemMessage, AIMessage
 
 # Import custom modules
-from utils import load_yaml_config, setup_logging, get_cache_key, load_from_cache, save_to_cache, APP_CONFIG_PATH
+from advisor_utils import load_yaml_config, setup_logging, get_cache_key, load_from_cache, save_to_cache, APP_CONFIG_PATH
 try:
     from prompt_builder import NutridinePromptBuilder
 except ImportError:

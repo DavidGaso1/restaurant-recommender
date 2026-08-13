@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import asyncio
 from vector_db_rag import NutritionRAGEngine, UserProfileLoader, RetrievalConfig
 from vector_db_ingest import NutritionVectorDB, NigerianFoodIngester
-from utils import load_yaml_config, INGESTION_CONFIG_PATH
+from advisor_utils import load_yaml_config, INGESTION_CONFIG_PATH
 
 # Setup logging
 logging.basicConfig(level=logging.ERROR)  # Reduce noise for the user

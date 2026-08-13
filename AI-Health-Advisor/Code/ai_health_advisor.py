@@ -7,7 +7,7 @@ import asyncio
 from typing import Dict, List, Optional, Any, Union
 import base64
 
-from utils import load_yaml_config, PROMPT_CONFIG_PATH, APP_CONFIG_PATH, load_env
+from advisor_utils import load_yaml_config, PROMPT_CONFIG_PATH, APP_CONFIG_PATH, load_env
 import yaml
 from pathlib import Path
 from datetime import datetime

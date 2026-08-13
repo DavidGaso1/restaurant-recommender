@@ -18,7 +18,7 @@ sys.path.insert(0, str(code_dir))
 from dotenv import load_dotenv
 from vector_db_ingest import NigerianFoodIngester, NutritionVectorDB
 from vector_db_rag import NutritionRAGEngine, RetrievalConfig
-from utils import load_yaml_config, setup_logging
+from advisor_utils import load_yaml_config, setup_logging
 from typing import Optional
 
 # ============================================================================

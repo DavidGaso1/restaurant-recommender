@@ -108,7 +108,6 @@ class TestRecommendationEndpoints:
         assert response.status_code in [200, 400]
 
 
-@pytest.mark.health_advisor
 class TestHealthAnalysisEndpoints:
     """Test health analysis endpoints"""
     
@@ -373,7 +372,6 @@ class TestPerformance:
 class TestIntegration:
     """Integration tests for complete workflows"""
 
-    @pytest.mark.health_advisor
     def test_workflow_get_recommendations_and_analyze(self):
         """Test workflow: get recommendations then analyze one"""
         # 1. Get recommendations
