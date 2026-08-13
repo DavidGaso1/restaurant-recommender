@@ -5,7 +5,9 @@ Run with: pytest test_api.py -v
 
 import pytest
 from fastapi.testclient import TestClient
+import api
 from api import app
+from utils.data_loader import DataLoader
 
 # Create test client
 client = TestClient(app)
@@ -181,8 +183,12 @@ class TestDataManagementEndpoints:
         response = client.get("/api/items/nonexistent_item")
         assert response.status_code == 404
     
-    def test_create_interaction(self):
+    def test_create_interaction(self, monkeypatch, tmp_path):
         """Test create interaction endpoint"""
+        # Point the API's data loader at a throwaway directory so this test
+        # never writes to the committed data/sample_interactions.json.
+        monkeypatch.setattr(api, '_data_loader', DataLoader(data_dir=str(tmp_path)))
+
         payload = {
             "user_id": "user_001",
             "item_id": "food_001",
@@ -195,6 +201,10 @@ class TestDataManagementEndpoints:
         data = response.json()
         assert data["status"] == "created"
         assert data["interaction"]["rating"] == 5
+
+        # The write must have landed in the temp dir, not the repo's data/.
+        written = tmp_path / "sample_interactions.json"
+        assert written.exists()
     
     def test_create_interaction_invalid_rating(self):
         """Test create interaction with invalid rating"""
